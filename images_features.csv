@@ -1,0 +1,7 @@
+image_name,country,width,height,mean_pixel_value,file_size_bytes
+img_France_fitness_market.png,France,1909,1071,240.23668819719262,183271
+img_Italy_fitness_market.png,Italy,1909,1071,238.33883237248102,184151
+img_Japan_fitness_market.png,Japan,1909,1071,242.76182846108586,183281
+img_Morocco_fitness_market.png,Morocco,1909,1071,239.98192722173556,182344
+img_Portugal_fitness_market.png,Portugal,1908,1071,241.88358430374245,180425
+img_Spain_fitness_market.png,Spain,1909,1071,242.10937294421873,182054

@@ -1,0 +1,164 @@
+country,gym_id,city_code,club_type,main_concept,attractiveness,monthly_price,capacity,rating,active_members,churn_rate,avg_session_duration_min,opening_hours_week
+France,GYM_01,CITY_001,Yoga/Pilates,musculation,7.71,39.43,400.0,3.47,987,0.03,66,98
+France,GYM_02,CITY_002,Standard,coaching premium,6.47,46.87,650.0,3.51,2076,0.06,54,70
+France,GYM_03,CITY_003,Low cost,cardio,8.24,47.55,180.0,4.86,477,0.118,60,70
+france,GYM_04,CITY_004,Premium,cardio,6.56,38.89,220.0,3.31,1051,0.074,67,84
+France,GYM_05,CITY_005,Yoga/Pilates,musculation,7.47,59.07,350.0,,1231,0.102,53,98
+France,GYM_06,CITY_006,Yoga/Pilates,coaching premium,9.58,66.52,300.0,3.73,597,0.075,44,126
+France,GYM_07,CITY_007,Cross training,musculation,9.79,58.06,400.0,4.77,1347,0.07,74,140
+France,GYM_08,CITY_008,Cross training,crossfit,7.54,34.3,650.0,4.61,3164,0.079,51,126
+France,GYM_09,CITY_009,Standard,musculation,6.89,63.15,120.0,4.44,420,0.112,74,84
+France,GYM_10,CITY_010,Standard,cardio,6.81,59.64,350.0,3.76,833,0.049,75,98
+France,GYM_11,CITY_011,Premium,bien-être,8.47,61.41,180.0,3.85,736,0.074,38,168
+France,GYM_12,CITY_012,Cross training,musculation,7.3,52.89,350.0,3.54,1052,0.074,48,112
+France,GYM_13,CITY_013,Cross training,cardio,9.58,47.52,220.0,4.48,1052,0.078,41,98
+France,GYM_14,CITY_014,Yoga/Pilates,coaching premium,6.96,67.82,220.0,,1010,0.072,66,84
+France,GYM_15,CITY_015,Yoga/Pilates,bien-être,6.83,65.14,500.0,3.66,2154,0.105,58,168
+France,GYM_16,CITY_016,Boutique,cardio,6.98,36.66,650.0,4.38,1613,0.114,103,140
+france,GYM_17,CITY_017,Boutique,bien-être,7.17,25.72,650.0,3.31,3157,0.041,79,84
+France,GYM_18,CITY_018,Low cost,musculation,8.89,48.82,120.0,3.79,253,0.03,60,112
+France,GYM_19,CITY_019,Premium,coaching premium,7.97,85.22,400.0,3.34,841,0.091,79,126
+France,GYM_20,CITY_020,Boutique,cours collectifs,8.61,63.22,120.0,3.35,212,0.068,92,126
+Spain,GYM_01,CITY_021,Low cost,cardio,9.4,32.65,180.0,4.41,454,0.025,52,70
+Spain,GYM_02,CITY_022,Premium,cours collectifs,8.82,56.69,500.0,3.43,815,0.112,59,140
+Spain,GYM_03,CITY_023,Standard,musculation,8.84,39.24,220.0,4.87,706,0.04,54,140
+Spain,GYM_04,CITY_024,Boutique,musculation,9.54,51.64,180.0,3.78,695,0.104,72,112
+Spain,GYM_05,CITY_025,Low cost,cours collectifs,9.5,56.65,400.0,3.34,1673,0.085,79,140
+SPAIN,GYM_06,CITY_026,Cross training,cours collectifs,6.43,52.1,150.0,3.21,456,0.062,51,126
+Spain,GYM_07,CITY_027,Standard,coaching premium,7.18,34.35,220.0,3.75,570,0.093,73,98
+Spain,GYM_08,CITY_028,Boutique,bien-être,8.7,35.85,350.0,3.83,753,0.077,64,140
+Spain,GYM_09,CITY_029,Standard,crossfit,7.78,51.87,120.0,4.55,407,0.067,73,126
+Spain,GYM_10,CITY_030,Standard,bien-être,7.21,86.98,120.0,4.51,597,0.064,61,140
+Spain,GYM_11,CITY_031,Low cost,coaching premium,9.6,unknown,180.0,4.84,886,0.023,72,126
+Spain,GYM_12,CITY_032,Cross training,cours collectifs,7.75,41.75,500.0,3.49,1349,0.104,73,98
+Spain,GYM_13,CITY_033,Cross training,cardio,8.4,51.23,150.0,4.88,324,0.046,50,84
+Spain,GYM_14,CITY_034,Yoga/Pilates,musculation,8.99,63.16,650.0,3.81,2779,0.1,76,70
+Spain,GYM_15,CITY_035,Standard,coaching premium,8.54,31.43,180.0,3.32,447,0.054,68,84
+Spain,GYM_16,CITY_036,Premium,cours collectifs,7.93,31.2,300.0,3.46,1033,0.018,78,112
+Spain,GYM_17,CITY_037,Standard,cardio,6.54,52.96,400.0,3.76,1650,0.038,35,126
+Spain,GYM_18,CITY_038,Standard,crossfit,8.0,42.52,180.0,3.9,652,0.091,68,126
+Spain,GYM_19,CITY_039,Low cost,crossfit,9.79,29.69,650.0,4.46,842,0.116,34,168
+Spain,GYM_20,CITY_040,Yoga/Pilates,cours collectifs,7.9,42.84,150.0,4.76,316,0.025,64,70
+Italy,GYM_01,CITY_041,Premium,cours collectifs,8.71,57.28,350.0,4.24,483,0.074,85,98
+Italy,GYM_02,CITY_042,Low cost,cardio,9.05,58.21,650.0,4.01,2665,0.1,72,112
+Italy,GYM_03,CITY_043,Yoga/Pilates,cours collectifs,7.01,24.07,250.0,4.25,1142,0.042,43,84
+Italy,GYM_04,CITY_044,Yoga/Pilates,coaching premium,8.59,68.28,220.0,4.32,778,0.114,62,84
+Italy,GYM_05,CITY_045,Yoga/Pilates,musculation,6.49,61.06,150.0,,506,0.028,63,126
+Italy,GYM_06,CITY_046,Cross training,coaching premium,8.31,49.88,650.0,4.83,1290,0.044,70,112
+Italy,GYM_07,CITY_047,Premium,bien-être,6.75,45.19,650.0,3.74,2463,0.051,64,98
+Italia,GYM_08,CITY_048,Yoga/Pilates,cardio,7.39,57.0,400.0,4.27,1597,0.099,52,70
+Italy,GYM_09,CITY_049,Premium,crossfit,8.32,75.5,180.0,4.18,498,0.054,35,168
+Italy,GYM_10,CITY_050,Boutique,cours collectifs,8.43,54.53,350.0,3.61,1418,0.094,76,70
+Italy,GYM_11,CITY_051,Yoga/Pilates,coaching premium,7.72,47.44,180.0,3.86,482,0.016,107,70
+Italy,GYM_12,CITY_052,Cross training,cardio,9.37,57.49,220.0,4.35,743,0.081,60,126
+Italy,GYM_13,CITY_053,Yoga/Pilates,cours collectifs,6.72,67.73,250.0,3.56,1052,0.098,92,126
+Italy,GYM_14,CITY_054,Standard,cardio,9.66,77.39,500.0,,2046,0.08,67,126
+Italy,GYM_15,CITY_055,Standard,cours collectifs,9.33,31.85,650.0,3.87,1142,0.069,56,140
+Italy,GYM_16,CITY_056,Boutique,cours collectifs,9.85,31.73,350.0,4.58,1731,0.094,42,140
+Italy,GYM_17,CITY_057,Standard,cardio,8.88,19.25,650.0,4.4,3018,0.027,57,98
+Italy,GYM_18,CITY_058,Cross training,coaching premium,7.29,72.21,400.0,4.46,658,0.083,35,70
+Italy,GYM_19,CITY_059,Low cost,cardio,8.78,44.44,500.0,4.01,2250,0.038,42,140
+Italy,GYM_20,CITY_060,Yoga/Pilates,crossfit,9.21,52.64,300.0,3.75,1414,0.112,67,112
+Japan,GYM_01,CITY_061,Boutique,coaching premium,8.34,68.34,120.0,4.27,430,0.076,68,168
+Japan,GYM_02,CITY_062,Boutique,cardio,6.56,66.45,400.0,4.25,737,0.083,75,84
+Japan,GYM_03,CITY_063,Low cost,cardio,7.2,56.82,300.0,3.64,396,0.044,43,126
+Japan,GYM_04,CITY_064,Premium,coaching premium,9.25,55.42,300.0,4.75,1442,0.091,68,168
+Japan,GYM_05,CITY_065,Cross training,bien-être,9.62,50.76,300.0,3.9,1284,0.119,64,70
+Japan,GYM_06,CITY_066,Low cost,coaching premium,7.72,59.38,120.0,4.61,526,0.064,82,98
+Japan,GYM_07,CITY_067,Cross training,crossfit,6.87,72.79,180.0,4.47,595,0.096,88,126
+Japan,GYM_08,CITY_068,Cross training,crossfit,9.05,49.09,120.0,3.55,579,0.079,53,140
+Japan,GYM_09,CITY_069,Low cost,cardio,9.47,19.31,150.0,4.61,665,0.073,58,126
+Japan,GYM_10,CITY_070,Premium,bien-être,6.71,73.79,350.0,4.02,1424,0.08,80,84
+Japan,GYM_11,CITY_071,Boutique,musculation,9.22,71.27,150.0,4.87,516,0.056,73,98
+Japan,GYM_12,CITY_072,Standard,musculation,6.72,73.04,350.0,3.97,1116,0.088,86,126
+Japan,GYM_13,CITY_073,Premium,coaching premium,6.91,67.79,400.0,3.64,549,0.08,73,84
+Japan,GYM_14,CITY_074,Premium,coaching premium,7.55,49.74,500.0,3.33,1474,0.076,71,98
+Japan,GYM_15,CITY_075,Boutique,bien-être,6.89,52.58,180.0,3.79,814,0.069,68,84
+Japan,GYM_16,CITY_076,Standard,crossfit,8.51,76.63,650.0,3.79,1217,0.024,54,70
+Japan,GYM_17,CITY_077,Boutique,bien-être,8.27,79.0,650.0,3.42,2485,0.019,57,70
+Japan,GYM_18,CITY_078,Boutique,bien-être,8.08,69.72,120.0,3.47,270,0.1,89,70
+Japan,GYM_19,CITY_079,Low cost,bien-être,8.49,68.33,650.0,4.77,-50,0.071,66,84
+Japan,GYM_20,CITY_080,Standard,coaching premium,9.02,76.07,150.0,4.07,435,0.071,66,168
+Portugal,GYM_01,CITY_081,Yoga/Pilates,musculation,6.77,34.2,120.0,4.16,240,0.049,70,112
+Portugal,GYM_02,CITY_082,Yoga/Pilates,bien-être,7.22,40.1,500.0,3.8,1547,0.024,32,168
+Portugal,GYM_03,CITY_083,Low cost,coaching premium,8.98,74.18,650.0,4.16,1480,0.053,81,84
+Portugal,GYM_04,CITY_084,Low cost,musculation,8.53,44.84,500.0,3.76,1050,0.026,39,140
+Portugal,GYM_05,CITY_085,Low cost,crossfit,7.68,61.64,400.0,3.35,1843,0.023,61,98
+Portugal,GYM_06,CITY_086,Premium,crossfit,6.46,47.44,300.0,4.76,1471,0.067,74,140
+Portugal,GYM_07,CITY_087,Standard,coaching premium,8.74,46.39,180.0,4.17,789,0.037,72,84
+Portugal,GYM_08,CITY_088,Yoga/Pilates,cours collectifs,7.53,48.92,120.0,3.61,422,0.045,23,126
+Portugal,GYM_09,CITY_089,Cross training,cardio,8.17,42.23,300.0,4.21,743,0.029,68,168
+Portugal,GYM_10,CITY_090,Cross training,musculation,8.32,53.77,250.0,3.35,302,0.027,47,168
+Portugal,GYM_11,CITY_091,Yoga/Pilates,cours collectifs,8.05,20.22,150.0,4.78,250,0.092,47,70
+Portugal,GYM_12,CITY_092,Yoga/Pilates,bien-être,7.12,54.35,,4.43,1738,0.094,59,112
+Portugal,GYM_13,CITY_093,Cross training,cardio,6.97,50.52,650.0,4.33,3022,0.048,56,84
+Portugal,GYM_14,CITY_094,Premium,cours collectifs,7.77,41.5,180.0,3.84,642,0.072,80,168
+Portugal,GYM_15,CITY_095,Premium,bien-être,8.16,49.58,250.0,3.85,1161,0.081,58,98
+Portugal,GYM_16,CITY_096,Cross training,musculation,7.91,62.01,220.0,4.38,927,0.08,49,112
+Portugal,GYM_17,CITY_097,Cross training,cours collectifs,9.0,56.59,120.0,4.52,159,0.075,76,84
+Portugal,GYM_18,CITY_098,Boutique,musculation,8.13,39.31,220.0,4.11,646,0.078,65,168
+Portugal,GYM_19,CITY_099,Standard,cours collectifs,9.19,39.02,150.0,4.43,186,0.078,54,112
+Portugal,GYM_20,CITY_100,Low cost,cardio,8.3,34.17,650.0,3.51,1626,0.039,44,168
+Morocco,GYM_01,CITY_101,Standard,cardio,8.02,40.53,400.0,4.24,1805,0.113,99,112
+Morocco,GYM_02,CITY_102,Cross training,musculation,9.62,54.87,500.0,3.84,1405,0.092,71,70
+Maroc,GYM_03,CITY_103,Standard,coaching premium,9.64,24.15,220.0,4.87,368,0.112,60,168
+Morocco,GYM_04,CITY_104,Boutique,musculation,7.49,45.53,250.0,3.84,618,0.099,42,126
+Morocco,GYM_05,CITY_105,Cross training,cardio,8.51,35.06,300.0,4.67,754,0.051,48,84
+Morocco,GYM_06,CITY_106,Premium,coaching premium,9.61,31.79,300.0,4.75,561,0.067,63,140
+Morocco,GYM_07,CITY_107,Boutique,bien-être,6.52,52.54,650.0,3.67,812,0.085,52,168
+Morocco,GYM_08,CITY_108,Premium,cours collectifs,9.81,69.87,400.0,4.66,1243,0.078,39,126
+Morocco,GYM_09,CITY_109,Cross training,bien-être,7.79,56.9,120.0,3.79,160,0.065,57,98
+Morocco,GYM_10,CITY_110,Boutique,cardio,6.63,34.43,120.0,4.09,326,0.074,83,168
+Morocco,GYM_11,CITY_111,Cross training,coaching premium,6.76,30.05,650.0,4.48,1448,0.083,58,112
+Morocco,GYM_12,CITY_112,Yoga/Pilates,cardio,9.2,34.4,180.0,4.14,374,0.086,76,126
+Morocco,GYM_13,CITY_113,Yoga/Pilates,cours collectifs,8.48,49.38,400.0,4.71,631,0.041,35,140
+Morocco,GYM_14,CITY_114,Boutique,coaching premium,8.51,15,650.0,3.35,991,0.037,49,98
+Morocco,GYM_15,CITY_115,Yoga/Pilates,cours collectifs,6.83,42.62,120.0,4.4,516,0.051,74,84
+Morocco,GYM_16,CITY_116,Boutique,bien-être,9.29,33.39,250.0,4.61,688,0.073,60,84
+Morocco,GYM_17,CITY_117,Boutique,musculation,9.41,33.03,350.0,4.16,1483,0.06,65,98
+Morocco,GYM_18,CITY_118,Premium,cardio,8.19,50.18,500.0,3.88,864,0.103,76,112
+Morocco,GYM_19,CITY_119,Standard,cours collectifs,6.86,42.16,300.0,4.36,1402,0.027,70,112
+Morocco,GYM_20,CITY_120,Standard,bien-être,8.14,35.92,350.0,4.05,561,0.03,52,98
+Germany,GYM_01,CITY_121,Cross training,cardio,9.55,61.58,500.0,4.22,1539,0.075,75,70
+Germany,GYM_02,CITY_122,Cross training,cardio,7.87,63.37,300.0,3.28,1201,0.024,28,112
+Germany,GYM_03,CITY_123,Standard,musculation,9.1,69.54,400.0,4.43,1340,0.065,60,168
+Germany,GYM_04,CITY_124,Yoga/Pilates,coaching premium,9.74,57.3,220.0,3.66,399,0.103,46,70
+Germany,GYM_05,CITY_125,Standard,cardio,8.14,34.35,250.0,4.51,627,0.052,75,70
+Germany,GYM_06,CITY_126,Standard,musculation,8.13,49.22,180.0,3.62,269,0.015,87,98
+Germany,GYM_07,CITY_127,Low cost,musculation,7.35,33.32,120.0,3.36,206,0.115,78,168
+Germany,GYM_08,CITY_128,Cross training,cardio,8.22,67.68,250.0,4.49,957,0.104,80,70
+Germany,GYM_09,CITY_129,Low cost,coaching premium,9.56,76.97,650.0,3.29,877,0.089,76,168
+Germany,GYM_10,CITY_130,Boutique,cardio,9.9,40.49,250.0,3.73,994,0.035,98,84
+Germany,GYM_11,CITY_131,Cross training,cardio,7.88,67.2,180.0,3.29,434,0.102,73,70
+Germany,GYM_12,CITY_132,Yoga/Pilates,bien-être,8.68,70.63,180.0,4.02,692,0.051,33,168
+Germany,GYM_13,CITY_133,Cross training,crossfit,7.82,76.67,300.0,4.12,723,0.081,66,126
+Germany,GYM_14,CITY_134,Premium,crossfit,8.56,59.15,180.0,4.8,263,0.016,76,126
+Germany,GYM_15,CITY_135,Boutique,cardio,9.09,50.86,400.0,4.27,892,0.057,27,140
+Germany,GYM_16,CITY_136,Standard,musculation,7.86,80.11,180.0,3.61,535,0.046,54,84
+Germany,GYM_17,CITY_137,Yoga/Pilates,crossfit,7.44,30.93,650.0,4.36,2751,0.042,45,112
+Germany,GYM_18,CITY_138,Low cost,crossfit,7.86,90.34,220.0,3.48,318,0.057,52,126
+Germany,GYM_19,CITY_139,Boutique,crossfit,8.67,62.05,150.0,3.59,398,0.019,96,84
+Germany,GYM_20,CITY_140,Yoga/Pilates,musculation,9.13,51.06,120.0,4.85,380,0.078,59,70
+USA,GYM_01,CITY_141,Yoga/Pilates,coaching premium,7.01,89.89,400.0,4.38,1844,0.064,54,126
+USA,GYM_02,CITY_142,Yoga/Pilates,musculation,7.18,103.0,150.0,4.19,440,0.056,75,98
+USA,GYM_03,CITY_143,Standard,crossfit,6.85,74.0,250.0,4.31,998,0.045,66,112
+USA,GYM_04,CITY_144,Yoga/Pilates,cours collectifs,7.7,82.38,300.0,4.04,1456,0.026,48,112
+USA,GYM_05,CITY_145,Standard,cardio,6.67,69.77,180.0,4.02,780,0.052,78,84
+USA,GYM_06,CITY_146,Premium,cardio,8.3,75.73,400.0,4.09,852,0.032,70,70
+USA,GYM_07,CITY_147,Cross training,crossfit,7.57,74.45,250.0,3.52,1136,0.107,53,98
+USA,GYM_08,CITY_148,Premium,crossfit,9.48,73.21,150.0,3.2,654,0.068,59,168
+USA,GYM_09,CITY_149,Premium,cours collectifs,7.08,66.52,400.0,4.15,874,0.082,53,126
+USA,GYM_10,CITY_150,Boutique,cardio,9.13,73.73,150.0,4.12,374,0.081,56,140
+USA,GYM_11,CITY_151,Standard,crossfit,9.04,62.22,220.0,4.51,515,0.089,68,140
+USA,GYM_12,CITY_152,Cross training,musculation,8.88,60.26,150.0,3.33,676,0.117,61,126
+USA,GYM_13,CITY_153,Standard,coaching premium,7.96,85.45,120.0,3.85,291,0.066,86,98
+USA,GYM_14,CITY_154,Cross training,musculation,7.28,79.5,500.0,3.37,910,0.098,61,126
+USA,GYM_15,CITY_155,Standard,cardio,7.44,76.49,180.0,3.59,866,0.031,70,112
+USA,GYM_16,CITY_156,Premium,crossfit,8.96,44.15,300.0,3.75,622,0.037,54,70
+USA,GYM_17,CITY_157,Boutique,crossfit,8.68,83.31,400.0,4.0,722,0.036,57,126
+USA,GYM_18,CITY_158,Premium,crossfit,9.12,77.98,180.0,4.49,761,0.046,68,112
+USA,GYM_19,CITY_159,Standard,cardio,9.79,67.74,350.0,3.2,586,0.087,43,112
+USA,GYM_20,CITY_160,Boutique,musculation,8.35,61.97,250.0,4.31,555,0.099,55,98
+France,GYM_03,CITY_003,Low cost,cardio,8.24,47.55,180.0,4.86,477,0.118,60,70
+Italia,GYM_08,CITY_048,Yoga/Pilates,cardio,7.39,57.0,400.0,4.27,1597,0.099,52,70
+Portugal,GYM_17,CITY_097,Cross training,cours collectifs,9.0,56.59,120.0,4.52,159,0.075,76,84

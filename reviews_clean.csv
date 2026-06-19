@@ -1,0 +1,1201 @@
+review_id,country,gym_id,review_month,topic,sentiment,score,source
+R00001,Germany,GYM_09,2024-06,application mobile,negative,1.79,Survey
+R00002,USA,GYM_05,2023-02,propreté,positive,4.21,TikTok
+R00003,France,GYM_11,2025-02,machines,positive,4.92,TikTok
+R00004,Italy,GYM_02,2022-06,coachs,negative,1.97,Google Reviews
+R00005,Spain,GYM_08,2025-01,cours collectifs,positive,4.89,TikTok
+R00006,France,GYM_20,2025-07,ambiance,positive,4.25,TikTok
+R00007,Morocco,GYM_09,2025-10,horaires,positive,3.94,Instagram
+R00008,Portugal,GYM_13,2025-06,application mobile,positive,4.92,Survey
+R00009,Morocco,GYM_03,2025-04,ambiance,positive,3.97,Google Reviews
+R00010,Spain,GYM_18,2023-05,coachs,positive,4.02,App Store
+R00011,Spain,GYM_08,2022-11,machines,positive,4.61,TikTok
+R00012,Portugal,GYM_20,2025-06,vestiaires,negative,2.7,Google Reviews
+R00013,Portugal,GYM_04,2022-09,application mobile,negative,1.65,Google Reviews
+R00014,Spain,GYM_18,2023-07,ambiance,positive,4.84,Instagram
+R00015,Morocco,GYM_07,2023-05,vestiaires,neutral,3.52,Survey
+R00016,Portugal,GYM_02,2024-04,application mobile,positive,4.83,Google Reviews
+R00017,France,GYM_11,2025-05,application mobile,neutral,3.46,Instagram
+R00018,USA,GYM_18,2024-12,propreté,neutral,3.48,Google Reviews
+R00019,Spain,GYM_05,2023-12,ambiance,neutral,3.5,TikTok
+R00020,Italy,GYM_14,2023-08,horaires,positive,4.27,Google Reviews
+R00021,Morocco,GYM_07,2025-07,prix,neutral,3.77,App Store
+R00022,Germany,GYM_20,2023-04,coachs,neutral,3.16,Instagram
+R00023,Germany,GYM_01,2023-10,affluence,positive,3.9,Instagram
+R00024,Portugal,GYM_06,2022-07,affluence,neutral,3.54,Google Reviews
+R00025,USA,GYM_08,2024-06,horaires,positive,3.92,App Store
+R00026,JAPAN,GYM_08,2023-01,affluence,positive,4.89,App Store
+R00027,Portugal,GYM_03,2023-06,horaires,negative,2.25,TikTok
+R00028,Germany,GYM_18,2022-02,prix,positive,4.2,App Store
+R00029,Italy,GYM_19,2023-05,propreté,negative,1.07,Google Reviews
+R00030,Germany,GYM_12,2023-09,affluence,neutral,3.51,TikTok
+R00031,Spain,GYM_13,2023-01,application mobile,negative,1.22,Google Reviews
+R00032,Germany,GYM_01,2024-11,cours collectifs,neutral,3.29,App Store
+R00033,Germany,GYM_03,2023-10,ambiance,negative,1.31,App Store
+R00034,Spain,GYM_10,2025-07,affluence,neutral,3.0,App Store
+R00035,Germany,GYM_10,2023-01,affluence,neutral,2.87,Survey
+R00036,Italy,GYM_20,2024-02,vestiaires,neutral,3.28,Google Reviews
+R00037,Portugal,GYM_10,2025-02,ambiance,positive,4.46,App Store
+R00038,USA,GYM_15,2023-02,vestiaires,positive,4.46,Survey
+R00039,Italy,GYM_03,2025-07,ambiance,positive,4.15,App Store
+R00040,Spain,GYM_08,2023-03,cours collectifs,neutral,3.45,Instagram
+R00041,France,GYM_02,2024-07,ambiance,positive,4.52,Google Reviews
+R00042,USA,GYM_14,2025-01,cours collectifs,negative,2.68,Survey
+R00043,USA,GYM_13,2025-06,propreté,positive,4.09,Google Reviews
+R00044,Germany,GYM_08,2025-09,vestiaires,positive,4.57,Survey
+R00045,France,GYM_18,2022-08,machines,positive,4.05,Instagram
+R00046,USA,GYM_17,2025-03,horaires,negative,1.54,Survey
+R00047,Germany,GYM_18,2022-11,machines,positive,4.13,Survey
+R00048,Portugal,GYM_08,2023-06,vestiaires,negative,2.09,Survey
+R00049,Japan,GYM_09,2025-10,application mobile,positive,4.77,Instagram
+R00050,Portugal,GYM_11,2024-11,prix,positive,4.67,Instagram
+R00051,Italy,GYM_08,2022-10,cours collectifs,positive,4.63,Google Reviews
+R00052,Germany,GYM_14,2024-06,affluence,positive,4.4,Google Reviews
+R00053,Japan,GYM_14,2025-02,propreté,positive,4.3,TikTok
+R00054,Germany,GYM_16,2023-11,application mobile,positive,4.23,Survey
+R00055,Germany,GYM_18,2024-11,ambiance,neutral,3.71,Instagram
+R00056,USA,GYM_08,2024-08,propreté,positive,4.46,Survey
+R00057,Morocco,GYM_13,2024-06,coachs,neutral,3.64,TikTok
+R00058,France,GYM_13,2025-07,propreté,neutral,3.41,Google Reviews
+R00059,Germany,GYM_05,2022-12,propreté,negative,1.67,App Store
+R00060,Germany,GYM_11,2023-09,horaires,positive,4.59,Survey
+R00061,Portugal,GYM_14,2022-06,machines,positive,4.4,Google Reviews
+R00062,France,GYM_12,2022-05,propreté,positive,4.43,Google Reviews
+R00063,Japan,GYM_07,2025-04,coachs,negative,1.36,Instagram
+R00064,Italy,GYM_16,2025-01,cours collectifs,neutral,2.62,Survey
+R00065,Portugal,GYM_12,2025-03,prix,positive,4.68,Instagram
+R00066,Portugal,GYM_04,2023-08,ambiance,neutral,3.74,Survey
+R00067,Germany,GYM_07,2025-09,cours collectifs,positive,4.27,Google Reviews
+R00068,Portugal,GYM_20,2025-01,propreté,negative,1.78,App Store
+R00069,Germany,GYM_12,2025-06,horaires,positive,4.74,Google Reviews
+R00070,Germany,GYM_16,2023-12,machines,positive,4.83,Instagram
+R00071,Germany,GYM_06,2025-06,application mobile,neutral,3.05,TikTok
+R00072,USA,GYM_15,2025-11,ambiance,positive,4.77,App Store
+R00073,Morocco,GYM_08,2022-06,application mobile,negative,2.37,Survey
+R00074,Japan,GYM_15,2025-07,affluence,neutral,2.89,App Store
+R00075,France,GYM_16,2022-12,machines,negative,2.53,Instagram
+R00076,Morocco,GYM_09,2025-03,application mobile,positive,3.98,TikTok
+R00077,France,GYM_17,2022-06,cours collectifs,negative,1.82,Survey
+R00078,USA,GYM_18,2025-09,machines,neutral,2.71,Survey
+R00079,USA,GYM_01,2023-03,affluence,positive,3.87,Instagram
+R00080,Portugal,GYM_19,2024-12,vestiaires,positive,4.55,App Store
+R00081,Germany,GYM_18,2025-09,machines,positive,4.49,App Store
+R00082,Portugal,GYM_09,2025-11,cours collectifs,positive,4.88,App Store
+R00083,Spain,GYM_18,2025-09,coachs,negative,2.28,Instagram
+R00084,Japan,GYM_16,2025-02,vestiaires,positive,4.07,TikTok
+R00085,Portugal,GYM_04,2023-07,cours collectifs,negative,1.73,App Store
+R00086,Italy,GYM_10,2024-11,coachs,positive,4.66,App Store
+R00087,France,GYM_02,2025-09,coachs,neutral,3.61,Survey
+R00088,Spain,GYM_01,2024-07,machines,neutral,3.68,Survey
+R00089,Morocco,GYM_06,2023-05,machines,negative,2.4,Google Reviews
+R00090,Spain,GYM_13,2025-01,propreté,neutral,3.25,Instagram
+R00091,Italy,GYM_19,2022-06,cours collectifs,negative,2.01,Google Reviews
+R00092,Germany,GYM_20,2025-04,cours collectifs,neutral,3.36,TikTok
+R00093,Germany,GYM_15,2023-08,ambiance,negative,1.78,Survey
+R00094,Portugal,GYM_19,2025-04,prix,neutral,3.59,Instagram
+R00095,Japan,GYM_09,2022-11,cours collectifs,neutral,3.53,Instagram
+R00096,Spain,GYM_06,2024-05,ambiance,positive,4.79,Survey
+R00097,Portugal,GYM_02,2025-10,application mobile,positive,3.85,Survey
+R00098,Spain,GYM_08,2025-05,ambiance,negative,1.9,Instagram
+R00099,Germany,GYM_04,2025-06,coachs,neutral,2.67,App Store
+R00100,Italy,GYM_03,2023-08,ambiance,positive,4.67,TikTok
+R00101,Portugal,GYM_15,2025-09,application mobile,positive,3.81,Survey
+R00102,Portugal,GYM_17,2024-05,prix,neutral,2.83,TikTok
+R00103,France,GYM_14,2025-03,application mobile,neutral,3.37,Google Reviews
+R00104,Spain,GYM_08,2025-01,ambiance,negative,2.52,Google Reviews
+R00105,Portugal,GYM_19,2022-12,machines,positive,4.78,TikTok
+R00106,USA,GYM_09,2025-02,affluence,positive,3.95,Survey
+R00107,Spain,GYM_16,2023-10,horaires,positive,4.29,Google Reviews
+R00108,Italy,GYM_11,2024-08,application mobile,positive,4.45,Survey
+R00109,France,GYM_15,2023-05,horaires,positive,4.3,Google Reviews
+R00110,Germany,GYM_17,2022-01,vestiaires,negative,1.46,Survey
+R00111,Germany,GYM_02,2023-12,ambiance,positive,4.55,Survey
+R00112,USA,GYM_02,2024-12,coachs,positive,4.94,App Store
+R00113,USA,GYM_16,2025-05,ambiance,positive,4.47,Instagram
+R00114,Italy,GYM_10,2024-12,affluence,neutral,3.77,Google Reviews
+R00115,Japan,GYM_04,2022-08,coachs,positive,3.99,Survey
+R00116,Portugal,GYM_17,2024-03,machines,neutral,2.75,Survey
+R00117,Japan,GYM_15,2024-01,cours collectifs,neutral,3.01,TikTok
+R00118,Italy,GYM_03,2024-03,horaires,positive,3.86,TikTok
+R00119,Portugal,GYM_01,2023-08,ambiance,positive,4.6,TikTok
+R00120,USA,GYM_05,2024-07,horaires,positive,4.72,App Store
+R00121,Germany,GYM_15,2023-01,cours collectifs,negative,1.82,TikTok
+R00122,Germany,GYM_08,2024-03,propreté,negative,2.54,App Store
+R00123,USA,GYM_13,2025-07,coachs,positive,3.82,Survey
+R00124,France,GYM_05,2025-02,horaires,neutral,3.34,Google Reviews
+R00125,USA,GYM_04,2024-06,propreté,neutral,3.27,Instagram
+R00126,Germany,GYM_05,2023-05,horaires,positive,4.65,TikTok
+R00127,Germany,GYM_03,2025-08,vestiaires,negative,1.82,Survey
+R00128,Morocco,GYM_16,2022-03,ambiance,negative,2.21,Google Reviews
+R00129,Japan,GYM_10,2025-12,prix,negative,2.49,Survey
+R00130,Spain,GYM_04,2025-09,application mobile,positive,4.77,Google Reviews
+R00131,France,GYM_11,2023-07,horaires,neutral,3.58,App Store
+R00132,Germany,GYM_05,2024-03,ambiance,positive,3.89,Instagram
+R00133,Italy,GYM_06,2024-01,ambiance,positive,4.82,Instagram
+R00134,USA,GYM_19,2024-06,application mobile,positive,4.1,Survey
+R00135,Portugal,GYM_01,2024-06,application mobile,negative,1.33,TikTok
+R00136,Italy,GYM_03,2023-11,ambiance,positive,4.29,App Store
+R00137,Germany,GYM_09,2023-08,cours collectifs,positive,4.85,Survey
+R00138,USA,GYM_04,2025-01,horaires,positive,4.23,TikTok
+R00139,Portugal,GYM_10,2025-07,affluence,positive,4.61,App Store
+R00140,France,GYM_19,2025-12,propreté,negative,2.33,TikTok
+R00141,USA,GYM_10,2023-03,ambiance,neutral,2.74,App Store
+R00142,Japan,GYM_07,2025-08,coachs,neutral,3.32,Google Reviews
+R00143,France,GYM_10,2022-03,ambiance,neutral,3.73,App Store
+R00144,Italy,GYM_03,2023-09,affluence,negative,2.66,Instagram
+R00145,Japan,GYM_05,2023-12,vestiaires,neutral,3.26,TikTok
+R00146,Portugal,GYM_06,2024-07,application mobile,positive,4.47,App Store
+R00147,Spain,GYM_15,2022-10,cours collectifs,negative,1.13,Survey
+R00148,Morocco,GYM_03,2022-01,application mobile,neutral,3.22,TikTok
+R00149,Spain,GYM_15,2025-12,application mobile,positive,4.56,TikTok
+R00150,Germany,GYM_12,2023-03,machines,positive,3.97,Google Reviews
+R00151,Morocco,GYM_20,2022-05,machines,positive,4.91,App Store
+R00152,Germany,GYM_04,2022-03,application mobile,positive,4.63,Survey
+R00153,Spain,GYM_04,2024-11,coachs,positive,4.46,Survey
+R00154,USA,GYM_12,2025-12,vestiaires,neutral,3.28,Survey
+R00155,Italy,GYM_14,2024-08,ambiance,neutral,3.3,Survey
+R00156,Portugal,GYM_02,2023-02,machines,neutral,2.6,Survey
+R00157,Japan,GYM_12,2025-08,horaires,positive,3.94,TikTok
+R00158,Morocco,GYM_02,2023-01,prix,positive,4.06,Survey
+R00159,Spain,GYM_07,2025-03,propreté,neutral,3.35,Google Reviews
+R00160,Morocco,GYM_08,2025-01,cours collectifs,negative,1.66,Google Reviews
+R00161,Japan,GYM_19,2023-03,horaires,positive,4.92,Instagram
+R00162,France,GYM_09,2022-10,coachs,negative,2.05,TikTok
+R00163,Portugal,GYM_06,2022-02,coachs,positive,4.69,Google Reviews
+R00164,Morocco,GYM_08,2022-02,coachs,neutral,3.49,App Store
+R00165,France,GYM_05,2024-10,prix,neutral,2.7,Google Reviews
+R00166,USA,GYM_15,2024-09,ambiance,neutral,3.58,Google Reviews
+R00167,USA,GYM_17,2025-04,propreté,positive,4.33,TikTok
+R00168,Portugal,GYM_15,2022-02,propreté,neutral,3.4,Survey
+R00169,Germany,GYM_14,2024-08,machines,neutral,3.38,Google Reviews
+R00170,Spain,GYM_11,2022-05,coachs,neutral,3.69,App Store
+R00171,Morocco,GYM_13,2024-10,application mobile,negative,1.13,Survey
+R00172,Germany,GYM_04,2022-08,vestiaires,neutral,3.03,Instagram
+R00173,Germany,GYM_15,2024-03,horaires,negative,2.01,Survey
+R00174,Germany,GYM_14,2023-09,affluence,neutral,3.0,App Store
+R00175,Portugal,GYM_12,2025-08,machines,negative,1.48,Google Reviews
+R00176,Spain,GYM_03,2022-07,horaires,positive,4.74,Instagram
+R00177,France,GYM_19,2024-12,horaires,negative,1.5,Google Reviews
+R00178,Germany,GYM_12,2024-04,propreté,negative,1.35,App Store
+R00179,Portugal,GYM_12,2024-09,cours collectifs,positive,4.76,Instagram
+R00180,USA,GYM_08,2023-11,vestiaires,negative,1.06,App Store
+R00181,Spain,GYM_09,2024-04,vestiaires,neutral,3.09,TikTok
+R00182,France,GYM_20,2025-09,application mobile,negative,1.85,Google Reviews
+R00183,Italy,GYM_09,2023-08,horaires,neutral,2.77,App Store
+R00184,France,GYM_06,2025-01,affluence,negative,2.33,Google Reviews
+R00185,Italy,GYM_01,2024-10,cours collectifs,positive,4.52,Survey
+R00186,Germany,GYM_15,2023-12,application mobile,positive,4.29,App Store
+R00187,Spain,GYM_02,2025-04,propreté,positive,4.05,Google Reviews
+R00188,Portugal,GYM_15,2024-08,ambiance,neutral,3.09,Survey
+R00189,Germany,GYM_09,2024-09,prix,positive,3.93,App Store
+R00190,Germany,GYM_04,2025-08,ambiance,positive,4.93,Survey
+R00191,Portugal,GYM_02,2025-03,propreté,positive,4.79,Google Reviews
+R00192,Japan,GYM_10,2022-09,application mobile,negative,1.75,App Store
+R00193,Morocco,GYM_04,2025-12,affluence,positive,4.46,Instagram
+R00194,Italy,GYM_13,2023-03,vestiaires,neutral,3.65,TikTok
+R00195,Morocco,GYM_03,2025-12,propreté,positive,4.06,Survey
+R00196,France,GYM_15,2023-09,ambiance,negative,1.46,Survey
+R00197,Germany,GYM_14,2024-02,propreté,positive,4.08,App Store
+R00198,Italy,GYM_20,2025-09,horaires,positive,3.89,Google Reviews
+R00199,Germany,GYM_04,2025-02,affluence,positive,4.43,TikTok
+R00200,Spain,GYM_13,2025-12,horaires,negative,1.7,Instagram
+R00201,Morocco,GYM_06,2025-05,prix,positive,3.82,TikTok
+R00202,Japan,GYM_12,2025-06,coachs,positive,4.29,Instagram
+R00203,Spain,GYM_05,2022-12,ambiance,positive,4.39,Instagram
+R00204,Spain,GYM_06,2025-05,machines,negative,2.34,Survey
+R00205,USA,GYM_19,2025-04,horaires,neutral,3.25,App Store
+R00206,Italy,GYM_15,2024-05,application mobile,positive,4.3,App Store
+R00207,France,GYM_12,2023-08,machines,neutral,3.36,Survey
+R00208,France,GYM_02,2023-07,prix,positive,3.94,Google Reviews
+R00209,Germany,GYM_15,2025-12,propreté,neutral,2.89,Survey
+R00210,Japan,GYM_11,2024-09,coachs,neutral,3.5,Google Reviews
+R00211,USA,GYM_04,2023-10,prix,negative,2.28,TikTok
+R00212,Italy,GYM_02,2024-05,machines,positive,4.85,TikTok
+R00213,Italy,GYM_12,2023-07,affluence,positive,4.7,Survey
+R00214,Morocco,GYM_20,2025-05,horaires,positive,4.46,Google Reviews
+R00215,Morocco,GYM_04,2024-01,application mobile,neutral,3.44,App Store
+R00216,Italy,GYM_11,2025-07,coachs,positive,4.92,App Store
+R00217,Portugal,GYM_13,2025-10,prix,positive,4.41,App Store
+R00218,Germany,GYM_11,2025-07,vestiaires,negative,2.62,Google Reviews
+R00219,Germany,GYM_17,2023-12,application mobile,positive,4.73,Instagram
+R00220,Japan,GYM_11,2024-08,cours collectifs,negative,2.51,Instagram
+R00221,Italy,GYM_05,2022-07,vestiaires,positive,4.07,TikTok
+R00222,France,GYM_11,2025-04,coachs,negative,2.28,TikTok
+R00223,Germany,GYM_05,2025-09,ambiance,positive,4.36,Instagram
+R00224,USA,GYM_02,2025-08,cours collectifs,positive,3.95,Survey
+R00225,Portugal,GYM_15,2023-04,application mobile,positive,4.41,Survey
+R00226,Japan,GYM_12,2025-01,machines,neutral,2.62,Survey
+R00227,Portugal,GYM_13,2024-03,coachs,neutral,2.62,Instagram
+R00228,Italy,GYM_09,2024-07,horaires,positive,4.05,TikTok
+R00229,Spain,GYM_17,2023-07,prix,negative,2.44,Instagram
+R00230,Portugal,GYM_15,2022-10,affluence,negative,1.77,Google Reviews
+R00231,Japan,GYM_15,2022-02,affluence,negative,1.39,Google Reviews
+R00232,Germany,GYM_17,2024-01,prix,positive,4.93,App Store
+R00233,Japan,GYM_01,2022-07,horaires,positive,3.88,Instagram
+R00234,Italy,GYM_02,2024-07,coachs,positive,4.65,Survey
+R00235,USA,GYM_20,2022-06,propreté,positive,3.85,App Store
+R00236,Japan,GYM_05,2025-11,ambiance,neutral,3.6,TikTok
+R00237,Germany,GYM_04,2023-04,application mobile,neutral,3.36,Google Reviews
+R00238,France,GYM_08,2025-04,machines,positive,3.92,Google Reviews
+R00239,Spain,GYM_16,2022-02,vestiaires,neutral,3.26,TikTok
+R00240,Japan,GYM_05,2022-01,ambiance,positive,4.22,App Store
+R00241,Japan,GYM_19,2025-07,prix,positive,3.82,TikTok
+R00242,Morocco,GYM_03,2024-11,vestiaires,negative,1.59,TikTok
+R00243,France,GYM_13,2022-03,affluence,negative,1.44,App Store
+R00244,Portugal,GYM_01,2022-05,horaires,positive,4.53,Instagram
+R00245,Spain,GYM_19,2023-10,coachs,neutral,3.25,Google Reviews
+R00246,Morocco,GYM_18,2025-06,coachs,positive,4.17,Survey
+R00247,USA,GYM_06,2022-05,machines,negative,1.32,Google Reviews
+R00248,Portugal,GYM_07,2023-01,propreté,positive,4.52,App Store
+R00249,Portugal,GYM_17,2024-11,machines,positive,4.67,App Store
+R00250,France,GYM_07,2022-04,horaires,positive,4.5,App Store
+R00251,Spain,GYM_12,2024-02,machines,positive,4.34,Survey
+R00252,Morocco,GYM_06,2024-08,horaires,neutral,3.24,TikTok
+R00253,Portugal,GYM_03,2022-06,affluence,neutral,2.87,TikTok
+R00254,Italy,GYM_18,2022-07,prix,positive,4.79,App Store
+R00255,Portugal,GYM_10,2025-10,affluence,positive,4.59,Instagram
+R00256,USA,GYM_12,2025-11,horaires,positive,4.73,TikTok
+R00257,Germany,GYM_09,2022-04,prix,neutral,3.54,Survey
+R00258,Morocco,GYM_17,2025-08,coachs,negative,1.37,Google Reviews
+R00259,Italy,GYM_20,2024-05,propreté,neutral,2.92,Instagram
+R00260,Spain,GYM_08,2023-12,horaires,neutral,3.59,Survey
+R00261,FRANCE,GYM_20,2024-05,horaires,positive,4.83,App Store
+R00262,USA,GYM_03,2024-10,horaires,neutral,3.22,Survey
+R00263,Morocco,GYM_09,2022-08,propreté,positive,4.32,Instagram
+R00264,USA,GYM_17,2024-12,prix,positive,4.7,App Store
+R00265,Portugal,GYM_15,2025-04,application mobile,positive,4.96,Survey
+R00266,Japan,GYM_04,2022-05,machines,positive,4.92,Instagram
+R00267,USA,GYM_03,2023-09,horaires,negative,1.97,Google Reviews
+R00268,Portugal,GYM_10,2025-10,coachs,negative,2.63,App Store
+R00269,Japan,GYM_04,2022-09,cours collectifs,negative,1.69,Survey
+R00270,France,GYM_12,2023-12,machines,neutral,2.7,TikTok
+R00271,Italy,GYM_20,2022-05,application mobile,negative,2.56,Survey
+R00272,USA,GYM_17,2024-03,ambiance,positive,4.65,Google Reviews
+R00273,Italy,GYM_11,2024-05,machines,neutral,2.61,TikTok
+R00274,Morocco,GYM_05,2024-12,ambiance,negative,1.66,Instagram
+R00275,Italy,GYM_14,2022-04,prix,neutral,3.37,TikTok
+R00276,Italy,GYM_10,2023-09,cours collectifs,positive,4.61,App Store
+R00277,Portugal,GYM_03,2025-05,vestiaires,positive,4.48,App Store
+R00278,Italy,GYM_10,2022-06,vestiaires,neutral,3.34,Instagram
+R00279,Italy,GYM_06,2025-11,ambiance,neutral,3.13,App Store
+R00280,France,GYM_01,2025-06,ambiance,positive,4.83,App Store
+R00281,Japan,GYM_19,2025-05,propreté,positive,4.4,Survey
+R00282,Portugal,GYM_10,2025-08,affluence,neutral,3.64,App Store
+R00283,USA,GYM_03,2022-11,machines,neutral,3.36,Survey
+R00284,USA,GYM_15,2025-03,coachs,positive,4.57,App Store
+R00285,Morocco,GYM_12,2022-09,horaires,negative,2.38,TikTok
+R00286,Spain,GYM_11,2022-08,application mobile,positive,4.3,Survey
+R00287,Japan,GYM_05,2023-07,affluence,positive,4.5,TikTok
+R00288,Germany,GYM_08,2022-11,horaires,negative,1.04,TikTok
+R00289,Morocco,GYM_07,2024-08,vestiaires,neutral,3.14,Survey
+R00290,USA,GYM_10,2022-06,affluence,neutral,3.69,TikTok
+R00291,USA,GYM_08,2023-11,propreté,positive,4.94,Google Reviews
+R00292,Portugal,GYM_16,2025-06,machines,neutral,3.37,App Store
+R00293,France,GYM_04,2023-05,horaires,positive,4.69,Survey
+R00294,Morocco,GYM_02,2025-01,vestiaires,positive,4.64,Instagram
+R00295,Morocco,GYM_18,2024-01,vestiaires,positive,4.9,Survey
+R00296,Portugal,GYM_20,2022-08,coachs,neutral,3.32,Google Reviews
+R00297,Germany,GYM_12,2023-10,vestiaires,neutral,3.42,App Store
+R00298,Italy,GYM_07,2024-02,vestiaires,neutral,3.66,Google Reviews
+R00299,France,GYM_02,2023-10,machines,positive,4.04,TikTok
+R00300,USA,GYM_05,2024-09,coachs,neutral,3.34,App Store
+R00301,Morocco,GYM_06,2025-04,application mobile,positive,4.73,TikTok
+R00302,Morocco,GYM_17,2024-11,machines,negative,2.14,TikTok
+R00303,Portugal,GYM_16,2023-12,horaires,negative,1.94,Google Reviews
+R00304,Germany,GYM_19,2025-11,propreté,positive,4.75,TikTok
+R00305,USA,GYM_09,2025-02,ambiance,negative,2.6,Instagram
+R00306,France,GYM_19,2024-10,ambiance,neutral,3.13,Survey
+R00307,Italy,GYM_08,2025-09,prix,positive,4.98,Instagram
+R00308,France,GYM_15,2022-10,affluence,positive,3.81,Instagram
+R00309,Germany,GYM_17,2024-07,propreté,neutral,2.86,Instagram
+R00310,Japan,GYM_18,2025-07,machines,positive,4.79,TikTok
+R00311,Germany,GYM_11,2024-06,vestiaires,negative,1.29,App Store
+R00312,Morocco,GYM_09,2023-01,cours collectifs,neutral,3.53,App Store
+R00313,Portugal,GYM_08,2023-08,application mobile,negative,1.17,Instagram
+R00314,USA,GYM_11,2024-12,application mobile,positive,4.8,App Store
+R00315,Spain,GYM_19,2024-01,affluence,neutral,3.17,App Store
+R00316,Italy,GYM_10,2025-10,prix,positive,4.16,App Store
+R00317,USA,GYM_09,2023-02,cours collectifs,neutral,3.65,TikTok
+R00318,Portugal,GYM_18,2022-09,prix,neutral,3.07,TikTok
+R00319,Japan,GYM_08,2024-10,cours collectifs,positive,4.14,Instagram
+R00320,France,GYM_04,2025-10,machines,positive,4.22,Google Reviews
+R00321,Italy,GYM_01,2022-11,affluence,negative,1.08,Survey
+R00322,USA,GYM_07,2023-07,horaires,neutral,3.28,App Store
+R00323,France,GYM_03,2023-03,vestiaires,neutral,2.62,Google Reviews
+R00324,Italy,GYM_14,2022-12,propreté,negative,1.95,Survey
+R00325,USA,GYM_06,2023-07,propreté,negative,1.2,Google Reviews
+R00326,Portugal,GYM_19,2023-10,application mobile,neutral,2.75,Survey
+R00327,USA,GYM_05,2024-06,application mobile,negative,2.54,Instagram
+R00328,Spain,GYM_11,2024-06,application mobile,positive,4.87,Instagram
+R00329,France,GYM_11,2025-01,cours collectifs,neutral,3.22,Instagram
+R00330,Germany,GYM_14,2022-06,affluence,neutral,3.76,Google Reviews
+R00331,Italy,GYM_05,2023-04,propreté,positive,4.69,App Store
+R00332,Germany,GYM_08,2023-06,horaires,positive,4.83,App Store
+R00333,France,GYM_09,2025-09,cours collectifs,neutral,3.09,Google Reviews
+R00334,Spain,GYM_15,2024-02,vestiaires,positive,5.7,App Store
+R00335,Spain,GYM_10,2023-03,cours collectifs,positive,4.25,Instagram
+R00336,USA,GYM_05,2025-03,horaires,positive,4.93,Survey
+R00337,USA,GYM_18,2023-02,cours collectifs,negative,1.57,TikTok
+R00338,Spain,GYM_17,2025-10,horaires,positive,4.99,Google Reviews
+R00339,Spain,GYM_02,2024-09,cours collectifs,negative,2.0,TikTok
+R00340,Italy,GYM_06,2024-10,machines,positive,4.7,Google Reviews
+R00341,Japan,GYM_19,2024-09,machines,neutral,3.05,Google Reviews
+R00342,USA,GYM_05,2024-06,ambiance,neutral,3.27,Google Reviews
+R00343,USA,GYM_10,2024-02,application mobile,neutral,2.88,Google Reviews
+R00344,Japan,GYM_19,2024-04,horaires,positive,4.93,Google Reviews
+R00345,France,GYM_03,2024-07,propreté,negative,1.01,App Store
+R00346,Germany,GYM_06,2025-06,affluence,neutral,3.44,App Store
+R00347,Germany,GYM_15,2024-01,affluence,negative,2.2,Google Reviews
+R00348,Italy,GYM_12,2024-11,affluence,positive,4.92,TikTok
+R00349,Italy,GYM_08,2022-02,application mobile,negative,2.3,Survey
+R00350,Germany,GYM_18,2023-03,cours collectifs,positive,3.85,Survey
+R00351,Morocco,GYM_05,2025-11,prix,positive,4.6,Google Reviews
+R00352,Germany,GYM_20,2022-02,cours collectifs,neutral,3.35,Instagram
+R00353,Spain,GYM_04,2024-05,ambiance,neutral,3.71,Google Reviews
+R00354,Japan,GYM_02,2023-03,vestiaires,positive,4.76,Instagram
+R00355,France,GYM_05,2023-07,cours collectifs,neutral,3.16,TikTok
+R00356,Morocco,GYM_19,2025-08,horaires,neutral,2.83,Instagram
+R00357,Portugal,GYM_05,2024-10,cours collectifs,negative,1.34,Survey
+R00358,Portugal,GYM_09,2025-02,coachs,positive,3.87,Survey
+R00359,USA,GYM_02,2025-06,affluence,negative,2.46,TikTok
+R00360,Morocco,GYM_14,2023-08,affluence,positive,4.8,Instagram
+R00361,USA,GYM_08,2023-08,coachs,negative,1.73,Survey
+R00362,France,GYM_18,2024-03,vestiaires,positive,3.91,TikTok
+R00363,Italy,GYM_13,2023-02,horaires,positive,4.15,Google Reviews
+R00364,USA,GYM_12,2025-11,cours collectifs,positive,3.85,Google Reviews
+R00365,Portugal,GYM_13,2025-03,propreté,neutral,2.83,Google Reviews
+R00366,Japan,GYM_19,2024-12,cours collectifs,neutral,3.32,Survey
+R00367,Japan,GYM_11,2022-01,cours collectifs,positive,4.22,Instagram
+R00368,Spain,GYM_16,2025-09,ambiance,negative,1.92,Instagram
+R00369,Germany,GYM_08,2023-07,affluence,neutral,3.12,Survey
+R00370,Morocco,GYM_10,2024-09,machines,positive,4.13,Survey
+R00371,Spain,GYM_16,2023-09,cours collectifs,neutral,2.71,App Store
+R00372,Morocco,GYM_14,2023-03,coachs,positive,4.45,Google Reviews
+R00373,Portugal,GYM_18,2025-02,affluence,negative,1.28,App Store
+R00374,Italy,GYM_07,2024-01,ambiance,positive,4.09,Instagram
+R00375,USA,GYM_18,2025-08,horaires,neutral,3.14,App Store
+R00376,USA,GYM_16,2025-11,horaires,positive,4.03,Instagram
+R00377,Italy,GYM_18,2024-11,propreté,neutral,3.38,TikTok
+R00378,France,GYM_03,2025-07,propreté,negative,1.2,Google Reviews
+R00379,Germany,GYM_05,2023-03,prix,negative,1.79,Instagram
+R00380,France,GYM_07,2023-12,propreté,neutral,2.9,TikTok
+R00381,USA,GYM_16,2024-11,vestiaires,positive,4.83,Survey
+R00382,France,GYM_01,2023-06,vestiaires,neutral,2.96,App Store
+R00383,France,GYM_17,2025-08,affluence,negative,2.6,Instagram
+R00384,Spain,GYM_04,2023-04,cours collectifs,neutral,3.64,TikTok
+R00385,Portugal,GYM_12,2024-02,prix,positive,4.01,App Store
+R00386,Germany,GYM_15,2025-09,cours collectifs,neutral,3.74,App Store
+R00387,Spain,GYM_02,2024-01,affluence,positive,4.68,TikTok
+R00388,USA,GYM_02,2025-09,coachs,neutral,3.03,Google Reviews
+R00389,USA,GYM_14,2023-10,ambiance,neutral,2.62,Google Reviews
+R00390,France,GYM_08,2025-09,ambiance,positive,3.93,Survey
+R00391,Portugal,GYM_02,2025-08,application mobile,negative,1.95,TikTok
+R00392,France,GYM_06,2023-09,propreté,negative,1.43,Instagram
+R00393,Italy,GYM_13,2023-08,coachs,negative,1.13,TikTok
+R00394,Japan,GYM_19,2024-01,vestiaires,negative,1.99,App Store
+R00395,Germany,GYM_05,2025-09,prix,neutral,3.67,TikTok
+R00396,Morocco,GYM_02,2023-03,prix,positive,4.64,App Store
+R00397,Germany,GYM_11,2023-06,machines,positive,4.07,Survey
+R00398,Japan,GYM_12,2024-01,affluence,neutral,3.27,Instagram
+R00399,Germany,GYM_03,2023-07,cours collectifs,neutral,3.55,Google Reviews
+R00400,Spain,GYM_09,2025-10,coachs,positive,4.74,Survey
+R00401,Morocco,GYM_12,2022-01,application mobile,positive,3.94,Survey
+R00402,Morocco,GYM_09,2022-06,coachs,positive,4.06,Survey
+R00403,USA,GYM_18,2024-03,prix,neutral,3.43,Google Reviews
+R00404,Spain,GYM_12,2025-03,ambiance,neutral,2.69,App Store
+R00405,Germany,GYM_01,2024-01,prix,positive,4.75,TikTok
+R00406,Japan,GYM_19,2025-08,affluence,neutral,2.79,Instagram
+R00407,Italy,GYM_09,2024-08,coachs,positive,4.23,Google Reviews
+R00408,Italy,GYM_14,2023-08,machines,positive,4.02,Google Reviews
+R00409,Morocco,GYM_09,2025-11,machines,negative,1.47,TikTok
+R00410,Japan,GYM_15,2023-08,propreté,positive,4.05,Survey
+R00411,Morocco,GYM_20,2023-10,machines,positive,3.89,App Store
+R00412,Germany,GYM_20,2023-09,ambiance,positive,4.92,Instagram
+R00413,USA,GYM_11,2024-02,horaires,positive,4.58,App Store
+R00414,USA,GYM_19,2023-09,affluence,neutral,3.61,App Store
+R00415,Germany,GYM_12,2025-01,cours collectifs,positive,4.09,TikTok
+R00416,Italy,GYM_18,2025-11,machines,positive,3.85,Instagram
+R00417,USA,GYM_10,2022-05,affluence,negative,2.6,Survey
+R00418,Italy,GYM_10,2025-07,coachs,positive,3.86,Survey
+R00419,Germany,GYM_03,2025-03,machines,positive,4.88,TikTok
+R00420,Germany,GYM_18,2025-09,affluence,neutral,3.24,TikTok
+R00421,France,GYM_12,2024-11,ambiance,neutral,2.86,Google Reviews
+R00422,Spain,GYM_08,2023-11,coachs,neutral,2.63,TikTok
+R00423,France,GYM_19,2025-08,affluence,negative,1.88,App Store
+R00424,Germany,GYM_04,2023-05,cours collectifs,positive,4.65,TikTok
+R00425,Japan,GYM_15,2024-06,ambiance,positive,4.96,TikTok
+R00426,Italy,GYM_12,2024-07,prix,negative,1.79,App Store
+R00427,Germany,GYM_03,2025-11,coachs,positive,4.26,App Store
+R00428,Portugal,GYM_11,2023-02,vestiaires,positive,3.91,Survey
+R00429,Morocco,GYM_16,2025-11,machines,positive,4.74,App Store
+R00430,Spain,GYM_10,2025-10,prix,positive,4.87,Google Reviews
+R00431,Morocco,GYM_04,2022-11,cours collectifs,neutral,2.88,TikTok
+R00432,Italy,GYM_18,2024-12,affluence,positive,4.72,Survey
+R00433,Japan,GYM_13,2022-12,affluence,neutral,3.26,Survey
+R00434,France,GYM_20,2024-05,ambiance,negative,2.5,Survey
+R00435,Germany,GYM_01,2023-02,application mobile,neutral,3.59,Google Reviews
+R00436,Spain,GYM_18,2023-09,cours collectifs,positive,4.64,Survey
+R00437,Spain,GYM_09,2024-08,vestiaires,neutral,3.63,App Store
+R00438,Germany,GYM_20,2022-08,horaires,positive,4.33,App Store
+R00439,USA,GYM_20,2025-08,application mobile,positive,4.54,TikTok
+R00440,Spain,GYM_05,2023-04,application mobile,positive,5.0,Google Reviews
+R00441,Italy,GYM_12,2024-09,affluence,neutral,2.97,Survey
+R00442,Italy,GYM_19,2022-12,machines,positive,3.88,TikTok
+R00443,Italy,GYM_18,2023-07,coachs,positive,4.4,Instagram
+R00444,Morocco,GYM_15,2023-11,propreté,neutral,3.28,Survey
+R00445,Italy,GYM_07,2024-12,vestiaires,negative,2.17,Survey
+R00446,Germany,GYM_16,2024-05,machines,positive,4.21,Instagram
+R00447,Spain,GYM_19,2023-03,application mobile,positive,3.99,Google Reviews
+R00448,Portugal,GYM_08,2022-11,machines,neutral,3.6,TikTok
+R00449,USA,GYM_18,2025-01,prix,neutral,2.92,App Store
+R00450,Morocco,GYM_18,2022-03,machines,negative,2.58,TikTok
+R00451,Japan,GYM_14,2025-06,cours collectifs,positive,4.06,App Store
+R00452,France,GYM_15,2022-06,machines,positive,4.83,Google Reviews
+R00453,Japan,GYM_07,2025-02,horaires,negative,1.42,TikTok
+R00454,Germany,GYM_06,2023-02,cours collectifs,neutral,3.04,Google Reviews
+R00455,Morocco,GYM_18,2024-11,coachs,positive,3.81,App Store
+R00456,Portugal,GYM_10,2024-09,prix,neutral,3.5,Instagram
+R00457,Germany,GYM_02,2025-06,coachs,negative,1.16,Instagram
+R00458,Japan,GYM_05,2023-04,affluence,neutral,2.8,Survey
+R00459,Italy,GYM_19,2025-05,affluence,neutral,2.91,Survey
+R00460,USA,GYM_03,2022-06,affluence,neutral,2.83,TikTok
+R00461,Portugal,GYM_12,2024-08,horaires,positive,4.55,TikTok
+R00462,France,GYM_03,2024-06,horaires,neutral,3.4,Google Reviews
+R00463,Germany,GYM_07,2023-02,machines,negative,1.82,App Store
+R00464,Morocco,GYM_10,2025-01,coachs,positive,4.63,TikTok
+R00465,USA,GYM_11,2022-04,propreté,negative,2.55,Google Reviews
+R00466,USA,GYM_01,2022-11,machines,positive,4.46,Survey
+R00467,France,GYM_14,2025-09,coachs,positive,4.29,App Store
+R00468,Italy,GYM_09,2023-12,application mobile,positive,4.79,Google Reviews
+R00469,Morocco,GYM_06,2025-05,application mobile,positive,4.76,Instagram
+R00470,Germany,GYM_03,2022-01,cours collectifs,neutral,3.0,Survey
+R00471,Spain,GYM_05,2024-10,machines,neutral,2.73,Google Reviews
+R00472,France,GYM_11,2024-04,coachs,negative,1.24,Survey
+R00473,Spain,GYM_08,2025-11,prix,positive,4.45,Google Reviews
+R00474,Morocco,GYM_12,2022-09,affluence,negative,1.14,Instagram
+R00475,Italy,GYM_03,2022-01,ambiance,neutral,3.79,Instagram
+R00476,USA,GYM_12,2025-05,coachs,neutral,3.21,Survey
+R00477,USA,GYM_07,2022-07,coachs,positive,4.0,Google Reviews
+R00478,Germany,GYM_12,2023-09,coachs,negative,2.67,Instagram
+R00479,Portugal,GYM_03,2025-03,ambiance,positive,4.72,TikTok
+R00480,Portugal,GYM_01,2025-07,application mobile,negative,1.85,Instagram
+R00481,Japan,GYM_13,2022-04,cours collectifs,positive,4.57,Survey
+R00482,Germany,GYM_04,2025-05,ambiance,positive,4.13,Google Reviews
+R00483,France,GYM_12,2022-09,affluence,negative,1.43,TikTok
+R00484,Germany,GYM_12,2022-12,machines,neutral,3.19,Google Reviews
+R00485,France,GYM_19,2023-05,cours collectifs,positive,4.58,Google Reviews
+R00486,France,GYM_13,2025-05,vestiaires,neutral,3.21,Survey
+R00487,Germany,GYM_13,2024-11,vestiaires,positive,4.15,TikTok
+R00488,Italy,GYM_09,2022-06,vestiaires,positive,3.96,Instagram
+R00489,Italy,GYM_18,2025-02,prix,positive,4.93,App Store
+R00490,Germany,GYM_08,2022-06,affluence,positive,3.8,Google Reviews
+R00491,USA,GYM_20,2023-08,coachs,neutral,3.16,Google Reviews
+R00492,France,GYM_05,2022-11,machines,neutral,3.39,App Store
+R00493,Portugal,GYM_06,2025-12,application mobile,positive,4.1,Google Reviews
+R00494,France,GYM_11,2023-06,vestiaires,negative,1.19,Google Reviews
+R00495,Portugal,GYM_19,2024-08,machines,neutral,2.82,TikTok
+R00496,Morocco,GYM_02,2025-01,coachs,neutral,2.75,App Store
+R00497,Italy,GYM_09,2025-01,prix,neutral,3.57,Instagram
+R00498,France,GYM_02,2022-01,cours collectifs,negative,2.14,Google Reviews
+R00499,USA,GYM_12,2022-10,coachs,positive,4.67,Google Reviews
+R00500,Germany,GYM_08,2024-03,horaires,positive,4.77,App Store
+R00501,Spain,GYM_19,2024-09,propreté,positive,4.51,Instagram
+R00502,Japan,GYM_17,2024-02,prix,negative,2.43,Survey
+R00503,Portugal,GYM_10,2024-12,machines,positive,3.95,Google Reviews
+R00504,Morocco,GYM_07,2023-08,ambiance,positive,3.98,Instagram
+R00505,USA,GYM_12,2024-08,cours collectifs,neutral,3.54,TikTok
+R00506,Japan,GYM_05,2024-03,propreté,positive,4.53,Instagram
+R00507,Morocco,GYM_01,2022-01,affluence,negative,1.43,App Store
+R00508,Spain,GYM_07,2023-04,affluence,neutral,2.7,Survey
+R00509,France,GYM_05,2022-06,propreté,neutral,2.75,Instagram
+R00510,Germany,GYM_12,2025-12,prix,positive,3.85,TikTok
+R00511,Spain,GYM_17,2024-02,prix,positive,4.8,TikTok
+R00512,France,GYM_14,2022-09,cours collectifs,neutral,3.71,App Store
+R00513,Portugal,GYM_11,2024-02,horaires,negative,2.52,App Store
+R00514,USA,GYM_09,2023-01,coachs,positive,4.57,TikTok
+R00515,Spain,GYM_05,2024-05,machines,positive,4.87,App Store
+R00516,Germany,GYM_04,2023-02,machines,neutral,2.78,App Store
+R00517,USA,GYM_09,2022-06,coachs,negative,2.4,App Store
+R00518,France,GYM_07,2023-09,coachs,negative,2.38,Google Reviews
+R00519,Japan,GYM_12,2022-04,application mobile,positive,4.26,App Store
+R00520,Italy,GYM_01,2024-05,vestiaires,negative,1.82,TikTok
+R00521,Japan,GYM_04,2022-09,prix,positive,3.97,Google Reviews
+R00522,France,GYM_08,2024-02,horaires,positive,4.97,Google Reviews
+R00523,Portugal,GYM_03,2022-05,cours collectifs,positive,3.88,Survey
+R00524,Italy,GYM_03,2023-10,prix,negative,1.54,Google Reviews
+R00525,USA,GYM_02,2025-01,affluence,positive,4.39,Survey
+R00526,USA,GYM_01,2024-04,coachs,positive,4.63,App Store
+R00527,Japan,GYM_06,2024-05,coachs,positive,4.6,Google Reviews
+R00528,Japan,GYM_10,2024-12,machines,neutral,3.56,Google Reviews
+R00529,Spain,GYM_09,2024-03,cours collectifs,positive,4.99,TikTok
+R00530,Japan,GYM_18,2024-01,horaires,neutral,3.52,Survey
+R00531,USA,GYM_12,2024-09,horaires,negative,1.4,Survey
+R00532,Portugal,GYM_06,2025-03,cours collectifs,positive,4.07,Google Reviews
+R00533,Portugal,GYM_02,2024-07,vestiaires,negative,1.47,App Store
+R00534,Japan,GYM_06,2025-07,cours collectifs,positive,4.73,App Store
+R00535,France,GYM_08,2024-01,horaires,neutral,3.17,Instagram
+R00536,Italy,GYM_08,2025-12,horaires,neutral,2.95,TikTok
+R00537,France,GYM_12,2025-01,coachs,negative,1.68,TikTok
+R00538,Japan,GYM_16,2022-12,machines,neutral,3.38,Google Reviews
+R00539,Spain,GYM_02,2023-03,propreté,positive,4.97,TikTok
+R00540,USA,GYM_01,2025-04,cours collectifs,positive,4.87,Instagram
+R00541,Morocco,GYM_06,2023-09,propreté,negative,2.31,Google Reviews
+R00542,Italy,GYM_19,2022-10,prix,neutral,3.73,TikTok
+R00543,Morocco,GYM_03,2025-07,affluence,positive,4.68,TikTok
+R00544,Spain,GYM_11,2022-09,coachs,positive,4.8,Survey
+R00545,USA,GYM_11,2024-12,ambiance,positive,4.55,App Store
+R00546,Japan,GYM_19,2024-01,application mobile,negative,1.94,App Store
+R00547,Italy,GYM_06,2025-09,ambiance,neutral,2.98,Survey
+R00548,France,GYM_06,2025-04,cours collectifs,neutral,3.58,TikTok
+R00549,Spain,GYM_16,2025-12,prix,positive,3.89,Instagram
+R00550,Morocco,GYM_11,2022-06,horaires,positive,4.4,Survey
+R00551,France,GYM_09,2025-09,prix,positive,4.93,App Store
+R00552,Portugal,GYM_04,2022-04,affluence,neutral,2.6,Survey
+R00553,Germany,GYM_06,2024-08,affluence,negative,1.67,App Store
+R00554,Germany,GYM_04,2025-01,cours collectifs,negative,2.24,Instagram
+R00555,USA,GYM_03,2022-03,application mobile,neutral,2.84,Google Reviews
+R00556,Morocco,GYM_09,2022-05,horaires,negative,1.19,Instagram
+R00557,Germany,GYM_06,2024-12,prix,neutral,2.96,App Store
+R00558,USA,GYM_01,2025-06,coachs,positive,4.61,TikTok
+R00559,Germany,GYM_06,2023-10,cours collectifs,positive,4.64,Instagram
+R00560,Germany,GYM_18,2025-11,vestiaires,neutral,2.72,App Store
+R00561,Portugal,GYM_10,2022-04,affluence,positive,4.11,TikTok
+R00562,USA,GYM_05,2022-01,affluence,positive,4.61,Google Reviews
+R00563,Portugal,GYM_20,2022-07,propreté,neutral,3.65,Instagram
+R00564,Italy,GYM_10,2024-07,prix,negative,2.04,App Store
+R00565,Germany,GYM_16,2025-07,application mobile,neutral,2.98,Google Reviews
+R00566,Germany,GYM_06,2024-01,horaires,positive,4.4,Instagram
+R00567,USA,GYM_02,2024-06,application mobile,positive,4.75,Instagram
+R00568,Portugal,GYM_19,2025-09,prix,positive,4.17,Google Reviews
+R00569,Morocco,GYM_18,2025-02,cours collectifs,positive,4.19,TikTok
+R00570,France,GYM_13,2024-03,vestiaires,negative,2.36,Survey
+R00571,Japan,GYM_16,2024-02,propreté,positive,4.36,TikTok
+R00572,Italy,GYM_04,2024-05,coachs,negative,1.25,Instagram
+R00573,Japan,GYM_07,2024-04,prix,positive,4.74,Survey
+R00574,Japan,GYM_05,2023-05,horaires,negative,1.39,Google Reviews
+R00575,Spain,GYM_13,2024-12,horaires,neutral,3.02,App Store
+R00576,USA,GYM_01,2025-04,ambiance,neutral,2.74,TikTok
+R00577,Germany,GYM_04,2022-10,ambiance,positive,4.03,TikTok
+R00578,Spain,GYM_04,2022-07,application mobile,neutral,3.6,TikTok
+R00579,Morocco,GYM_14,2025-06,machines,positive,4.33,TikTok
+R00580,USA,GYM_02,2024-02,coachs,positive,4.4,TikTok
+R00581,Germany,GYM_02,2023-10,cours collectifs,positive,4.92,Google Reviews
+R00582,USA,GYM_09,2022-02,horaires,negative,2.47,App Store
+R00583,Portugal,GYM_09,2025-09,prix,negative,1.02,Instagram
+R00584,Italy,GYM_10,2024-05,horaires,negative,2.39,App Store
+R00585,Germany,GYM_20,2023-01,machines,neutral,3.55,Instagram
+R00586,Germany,GYM_16,2023-12,propreté,neutral,3.25,TikTok
+R00587,Italy,GYM_03,2024-09,affluence,positive,4.55,Instagram
+R00588,France,GYM_06,2023-01,propreté,positive,4.69,Instagram
+R00589,France,GYM_15,2023-12,cours collectifs,positive,4.26,App Store
+R00590,Morocco,GYM_15,2025-05,prix,neutral,2.92,Google Reviews
+R00591,Japan,GYM_12,2024-05,coachs,neutral,2.61,Survey
+R00592,Morocco,GYM_12,2023-05,prix,positive,4.46,App Store
+R00593,France,GYM_13,2025-01,cours collectifs,positive,4.04,Instagram
+R00594,Japan,GYM_07,2024-03,vestiaires,positive,4.9,Google Reviews
+R00595,France,GYM_16,2025-06,coachs,negative,1.77,TikTok
+R00596,France,GYM_08,2023-08,application mobile,positive,4.2,Survey
+R00597,Germany,GYM_12,2023-02,machines,positive,4.34,App Store
+R00598,Germany,GYM_19,2024-09,horaires,positive,4.76,TikTok
+R00599,Portugal,GYM_10,2024-07,prix,neutral,2.67,App Store
+R00600,Portugal,GYM_11,2023-05,application mobile,negative,2.58,Instagram
+R00601,Italy,GYM_17,2022-04,ambiance,neutral,2.94,Survey
+R00602,Morocco,GYM_05,2025-06,machines,neutral,2.67,App Store
+R00603,Portugal,GYM_14,2025-12,propreté,positive,4.72,TikTok
+R00604,Japan,GYM_11,2023-03,vestiaires,neutral,2.63,Survey
+R00605,Morocco,GYM_17,2022-11,vestiaires,positive,3.85,Instagram
+R00606,Portugal,GYM_04,2025-12,application mobile,positive,4.96,TikTok
+R00607,Italy,GYM_11,2023-03,horaires,neutral,2.66,Instagram
+R00608,Portugal,GYM_14,2023-10,horaires,neutral,3.31,App Store
+R00609,Portugal,GYM_15,2024-07,propreté,negative,1.74,TikTok
+R00610,Spain,GYM_16,2024-09,prix,negative,2.43,Survey
+R00611,Portugal,GYM_14,2022-10,coachs,positive,4.19,Instagram
+R00612,Morocco,GYM_14,2024-06,coachs,negative,2.07,App Store
+R00613,Italy,GYM_03,2025-05,coachs,neutral,3.33,App Store
+R00614,France,GYM_01,2023-02,coachs,positive,4.03,TikTok
+R00615,Italy,GYM_16,2022-06,coachs,neutral,3.05,TikTok
+R00616,Germany,GYM_14,2024-07,affluence,positive,3.88,Google Reviews
+R00617,France,GYM_18,2023-12,propreté,positive,4.87,App Store
+R00618,Japan,GYM_01,2025-05,cours collectifs,neutral,3.34,Instagram
+R00619,Morocco,GYM_10,2024-01,vestiaires,positive,3.87,TikTok
+R00620,Portugal,GYM_06,2022-03,application mobile,positive,4.99,App Store
+R00621,USA,GYM_17,2023-10,affluence,neutral,3.12,Instagram
+R00622,Morocco,GYM_16,2023-01,coachs,positive,4.29,Survey
+R00623,France,GYM_08,2022-09,cours collectifs,positive,4.68,Google Reviews
+R00624,Italy,GYM_04,2025-06,propreté,positive,4.93,Survey
+R00625,Portugal,GYM_18,2025-03,propreté,neutral,2.84,Google Reviews
+R00626,France,GYM_02,2024-03,machines,neutral,2.68,Survey
+R00627,Spain,GYM_18,2025-09,coachs,positive,4.11,Instagram
+R00628,France,GYM_10,2022-07,vestiaires,positive,4.64,App Store
+R00629,Italy,GYM_14,2022-07,vestiaires,negative,1.87,TikTok
+R00630,Spain,GYM_10,2022-07,machines,positive,3.96,Instagram
+R00631,Japan,GYM_09,2023-01,horaires,negative,2.18,Survey
+R00632,Portugal,GYM_06,2024-08,cours collectifs,positive,4.02,Survey
+R00633,Morocco,GYM_08,2025-07,prix,positive,4.89,Google Reviews
+R00634,USA,GYM_05,2024-09,prix,negative,1.22,Google Reviews
+R00635,Portugal,GYM_08,2023-07,application mobile,positive,4.49,Survey
+R00636,France,GYM_04,2022-03,application mobile,negative,1.21,App Store
+R00637,Morocco,GYM_14,2022-07,propreté,neutral,3.37,Google Reviews
+R00638,Italy,GYM_06,2024-05,ambiance,positive,4.39,App Store
+R00639,Spain,GYM_12,2022-12,prix,negative,2.37,Survey
+R00640,Germany,GYM_15,2024-01,machines,positive,4.53,Survey
+R00641,Italy,GYM_04,2025-11,propreté,positive,4.19,Instagram
+R00642,Spain,GYM_14,2024-07,ambiance,negative,1.74,Survey
+R00643,Italy,GYM_20,2023-11,ambiance,positive,4.51,Google Reviews
+R00644,Italy,GYM_16,2022-08,affluence,negative,2.23,Survey
+R00645,France,GYM_03,2023-09,propreté,positive,4.73,TikTok
+R00646,Japan,GYM_11,2025-09,ambiance,neutral,3.03,Google Reviews
+R00647,Germany,GYM_08,2025-07,affluence,neutral,3.64,Instagram
+R00648,France,GYM_01,2022-11,vestiaires,neutral,2.92,Survey
+R00649,USA,GYM_06,2024-08,horaires,positive,4.47,Instagram
+R00650,Morocco,GYM_09,2023-03,vestiaires,positive,4.77,Survey
+R00651,Germany,GYM_08,2024-05,ambiance,positive,3.82,Survey
+R00652,Spain,GYM_16,2022-08,machines,positive,3.96,Google Reviews
+R00653,Spain,GYM_13,2024-12,vestiaires,positive,3.87,Google Reviews
+R00654,Spain,GYM_20,2025-05,application mobile,negative,1.36,TikTok
+R00655,Japan,GYM_15,2023-12,propreté,negative,2.55,Instagram
+R00656,USA,GYM_11,2025-04,ambiance,neutral,3.21,Survey
+R00657,Morocco,GYM_15,2025-07,cours collectifs,positive,4.92,Google Reviews
+R00658,Morocco,GYM_12,2023-07,vestiaires,negative,1.64,TikTok
+R00659,Morocco,GYM_04,2022-11,machines,positive,4.86,Instagram
+R00660,Germany,GYM_04,2023-01,cours collectifs,positive,4.19,Google Reviews
+R00661,Germany,GYM_07,2023-01,horaires,positive,4.96,Google Reviews
+R00662,Germany,GYM_02,2025-08,ambiance,negative,1.25,Google Reviews
+R00663,USA,GYM_15,2024-09,coachs,neutral,2.98,Survey
+R00664,France,GYM_17,2024-12,affluence,neutral,2.61,TikTok
+R00665,USA,GYM_17,2022-12,ambiance,neutral,3.57,Instagram
+R00666,Italy,GYM_04,2025-03,ambiance,positive,4.75,App Store
+R00667,Germany,GYM_14,2025-09,cours collectifs,negative,2.09,App Store
+R00668,Germany,GYM_11,2024-05,coachs,negative,2.54,Instagram
+R00669,Germany,GYM_20,2025-12,vestiaires,neutral,3.57,App Store
+R00670,Morocco,GYM_18,2023-01,cours collectifs,neutral,3.18,TikTok
+R00671,Portugal,GYM_12,2022-09,coachs,negative,2.33,TikTok
+R00672,Morocco,GYM_04,2024-12,machines,neutral,3.69,TikTok
+R00673,Germany,GYM_18,2024-04,propreté,positive,4.82,TikTok
+R00674,Spain,GYM_01,2022-04,propreté,positive,4.6,Instagram
+R00675,Portugal,GYM_06,2025-08,application mobile,negative,1.3,Instagram
+R00676,France,GYM_10,2024-11,propreté,positive,3.81,App Store
+R00677,USA,GYM_04,2025-08,vestiaires,neutral,2.88,Instagram
+R00678,Germany,GYM_08,2025-09,application mobile,neutral,2.95,Google Reviews
+R00679,Germany,GYM_13,2025-08,horaires,positive,4.76,TikTok
+R00680,France,GYM_01,2023-01,ambiance,neutral,3.38,Survey
+R00681,Japan,GYM_12,2024-11,ambiance,neutral,2.97,Instagram
+R00682,Japan,GYM_10,2025-08,prix,positive,4.95,Instagram
+R00683,Italy,GYM_17,2022-03,affluence,positive,4.03,App Store
+R00684,Portugal,GYM_05,2023-05,propreté,positive,4.56,App Store
+R00685,USA,GYM_05,2023-09,ambiance,positive,4.17,Google Reviews
+R00686,Portugal,GYM_16,2024-12,horaires,neutral,3.72,Google Reviews
+R00687,Morocco,GYM_17,2022-12,vestiaires,positive,4.28,Google Reviews
+R00688,Italy,GYM_14,2024-02,prix,neutral,2.77,App Store
+R00689,Japan,GYM_07,2023-10,horaires,neutral,3.33,App Store
+R00690,Japan,GYM_20,2024-12,propreté,neutral,2.69,Google Reviews
+R00691,Morocco,GYM_15,2025-06,ambiance,positive,4.83,TikTok
+R00692,Japan,GYM_02,2023-09,affluence,neutral,3.64,Google Reviews
+R00693,Germany,GYM_09,2023-07,propreté,neutral,3.3,TikTok
+R00694,Morocco,GYM_17,2024-05,machines,negative,1.1,Google Reviews
+R00695,Portugal,GYM_07,2022-06,prix,positive,4.11,Instagram
+R00696,France,GYM_03,2025-05,cours collectifs,positive,4.0,Survey
+R00697,Spain,GYM_07,2025-09,affluence,neutral,3.1,Google Reviews
+R00698,Italy,GYM_01,2023-10,propreté,positive,4.28,Google Reviews
+R00699,Spain,GYM_02,2023-05,vestiaires,positive,4.84,Google Reviews
+R00700,Japan,GYM_09,2024-05,affluence,positive,4.29,Survey
+R00701,Morocco,GYM_01,2022-08,vestiaires,positive,4.82,Google Reviews
+R00702,Spain,GYM_19,2022-05,horaires,positive,4.13,TikTok
+R00703,Spain,GYM_10,2023-08,ambiance,neutral,3.5,Google Reviews
+R00704,Portugal,GYM_15,2025-07,propreté,positive,4.81,Survey
+R00705,Italy,GYM_18,2025-12,affluence,positive,4.25,TikTok
+R00706,Portugal,GYM_05,2025-11,horaires,positive,4.83,Google Reviews
+R00707,Italy,GYM_04,2025-01,ambiance,positive,4.42,Survey
+R00708,Spain,GYM_10,2025-12,horaires,positive,4.7,Instagram
+R00709,Germany,GYM_17,2022-12,cours collectifs,positive,4.67,TikTok
+R00710,Portugal,GYM_07,2025-07,ambiance,positive,4.17,Google Reviews
+R00711,USA,GYM_18,2025-07,prix,positive,4.69,App Store
+R00712,SPAIN,GYM_07,2024-08,horaires,neutral,3.7,App Store
+R00713,Italy,GYM_08,2025-04,prix,positive,4.08,Instagram
+R00714,Morocco,GYM_16,2025-04,application mobile,positive,4.55,TikTok
+R00715,Italy,GYM_19,2023-09,affluence,neutral,3.42,Instagram
+R00716,France,GYM_11,2023-03,affluence,positive,4.85,App Store
+R00717,Morocco,GYM_05,2023-10,machines,neutral,3.24,Survey
+R00718,USA,GYM_12,2024-08,vestiaires,neutral,2.98,Google Reviews
+R00719,Italy,GYM_20,2023-06,coachs,positive,4.14,TikTok
+R00720,Japan,GYM_09,2025-05,prix,neutral,3.64,Google Reviews
+R00721,France,GYM_17,2025-02,ambiance,neutral,3.63,Survey
+R00722,Japan,GYM_02,2024-11,vestiaires,neutral,2.75,Survey
+R00723,Italy,GYM_12,2025-02,application mobile,positive,4.88,Instagram
+R00724,USA,GYM_17,2024-02,horaires,neutral,2.76,TikTok
+R00725,France,GYM_08,2025-04,coachs,negative,1.1,TikTok
+R00726,Italy,GYM_15,2025-01,ambiance,positive,4.07,Instagram
+R00727,USA,GYM_12,2024-08,cours collectifs,positive,4.97,Google Reviews
+R00728,Portugal,GYM_12,2025-07,cours collectifs,positive,4.44,TikTok
+R00729,Morocco,GYM_13,2024-06,propreté,positive,4.65,Google Reviews
+R00730,Morocco,GYM_04,2024-10,application mobile,neutral,3.61,App Store
+R00731,Italy,GYM_13,2023-12,ambiance,neutral,2.94,Google Reviews
+R00732,Portugal,GYM_13,2023-03,vestiaires,negative,1.07,Survey
+R00733,Morocco,GYM_12,2024-07,ambiance,neutral,2.74,Google Reviews
+R00734,Italy,GYM_15,2022-05,vestiaires,positive,4.37,App Store
+R00735,Japan,GYM_05,2023-12,ambiance,positive,4.33,Google Reviews
+R00736,Japan,GYM_14,2025-11,prix,negative,1.85,Survey
+R00737,USA,GYM_16,2022-11,affluence,positive,3.82,Google Reviews
+R00738,Japan,GYM_02,2025-02,coachs,positive,4.53,Instagram
+R00739,France,GYM_19,2022-11,application mobile,positive,4.94,Instagram
+R00740,Germany,GYM_20,2025-05,propreté,negative,1.33,App Store
+R00741,Spain,GYM_07,2024-07,machines,positive,4.34,Instagram
+R00742,Japan,GYM_14,2025-02,coachs,neutral,3.4,TikTok
+R00743,Portugal,GYM_06,2023-10,machines,neutral,3.55,TikTok
+R00744,Spain,GYM_08,2022-09,prix,positive,4.02,Google Reviews
+R00745,Japan,GYM_17,2024-09,affluence,negative,2.25,Instagram
+R00746,Spain,GYM_06,2025-04,ambiance,positive,4.64,Google Reviews
+R00747,Spain,GYM_03,2022-09,ambiance,neutral,3.2,TikTok
+R00748,France,GYM_14,2023-12,propreté,neutral,3.34,TikTok
+R00749,Germany,GYM_08,2024-07,affluence,negative,2.07,App Store
+R00750,Spain,GYM_14,2024-07,cours collectifs,positive,4.56,Google Reviews
+R00751,Portugal,GYM_20,2024-03,application mobile,negative,2.18,Instagram
+R00752,France,GYM_01,2022-08,vestiaires,neutral,3.58,Google Reviews
+R00753,Germany,GYM_07,2023-09,affluence,neutral,3.71,App Store
+R00754,Spain,GYM_05,2025-02,application mobile,positive,4.79,App Store
+R00755,Germany,GYM_19,2023-06,affluence,positive,4.09,Instagram
+R00756,Germany,GYM_18,2024-07,coachs,neutral,3.28,App Store
+R00757,USA,GYM_09,2025-01,horaires,negative,2.29,Survey
+R00758,Italy,GYM_04,2024-05,coachs,neutral,2.83,Google Reviews
+R00759,Japan,GYM_17,2023-10,vestiaires,positive,4.37,TikTok
+R00760,France,GYM_06,2025-05,propreté,positive,4.3,Google Reviews
+R00761,Italy,GYM_16,2024-04,prix,negative,2.45,Google Reviews
+R00762,Portugal,GYM_08,2025-03,propreté,positive,4.67,Survey
+R00763,Germany,GYM_20,2023-07,ambiance,neutral,3.25,Google Reviews
+R00764,Italy,GYM_16,2023-01,vestiaires,positive,4.45,App Store
+R00765,Japan,GYM_02,2024-09,vestiaires,neutral,2.89,Instagram
+R00766,Italy,GYM_02,2025-06,propreté,positive,4.21,Instagram
+R00767,Spain,GYM_09,2023-11,affluence,neutral,3.46,Survey
+R00768,Japan,GYM_17,2025-10,prix,positive,4.33,Google Reviews
+R00769,Portugal,GYM_18,2023-11,horaires,negative,1.51,App Store
+R00770,Japan,GYM_20,2024-06,affluence,negative,2.51,TikTok
+R00771,France,GYM_09,2024-09,prix,positive,3.94,TikTok
+R00772,Spain,GYM_17,2022-08,vestiaires,positive,4.5,App Store
+R00773,Portugal,GYM_15,2025-01,machines,negative,1.37,Instagram
+R00774,Morocco,GYM_15,2025-02,propreté,neutral,2.7,Survey
+R00775,Spain,GYM_09,2025-05,cours collectifs,positive,4.63,Instagram
+R00776,Morocco,GYM_14,2024-10,vestiaires,negative,2.56,Google Reviews
+R00777,Portugal,GYM_08,2024-02,horaires,positive,4.46,Google Reviews
+R00778,Italy,GYM_16,2023-02,ambiance,positive,5.7,App Store
+R00779,Italy,GYM_07,2023-01,cours collectifs,neutral,3.78,Instagram
+R00780,Portugal,GYM_07,2023-04,ambiance,positive,4.52,App Store
+R00781,Italy,GYM_04,2022-06,machines,positive,3.85,TikTok
+R00782,France,GYM_18,2024-07,horaires,negative,1.66,TikTok
+R00783,Morocco,GYM_16,2025-01,application mobile,negative,2.05,Survey
+R00784,Italy,GYM_17,2023-03,ambiance,positive,4.38,Instagram
+R00785,France,GYM_17,2024-07,vestiaires,neutral,3.32,Google Reviews
+R00786,Morocco,GYM_13,2022-12,machines,negative,1.18,Google Reviews
+R00787,USA,GYM_11,2022-01,cours collectifs,neutral,3.07,Survey
+R00788,Spain,GYM_11,2023-05,coachs,positive,4.77,TikTok
+R00789,Portugal,GYM_08,2025-04,horaires,positive,4.44,App Store
+R00790,Italy,GYM_16,2024-03,horaires,positive,4.6,App Store
+R00791,Germany,GYM_09,2025-01,coachs,positive,3.86,TikTok
+R00792,Japan,GYM_04,2023-04,vestiaires,neutral,3.07,Survey
+R00793,Germany,GYM_07,2025-12,coachs,positive,4.69,Survey
+R00794,France,GYM_06,2022-09,vestiaires,positive,4.39,TikTok
+R00795,Morocco,GYM_16,2024-12,ambiance,positive,4.3,Google Reviews
+R00796,Germany,GYM_04,2022-04,cours collectifs,neutral,3.2,App Store
+R00797,USA,GYM_04,2023-10,application mobile,positive,3.93,App Store
+R00798,Morocco,GYM_18,2023-05,horaires,neutral,2.83,Google Reviews
+R00799,Germany,GYM_04,2025-08,ambiance,positive,4.5,Instagram
+R00800,Italy,GYM_10,2025-08,vestiaires,positive,3.9,Survey
+R00801,USA,GYM_03,2023-07,machines,positive,4.13,Instagram
+R00802,Italy,GYM_11,2025-04,ambiance,positive,4.75,Survey
+R00803,Spain,GYM_03,2023-03,horaires,positive,4.14,App Store
+R00804,Portugal,GYM_09,2024-02,application mobile,neutral,3.45,Survey
+R00805,Morocco,GYM_19,2024-05,affluence,neutral,2.97,Instagram
+R00806,Italy,GYM_01,2023-04,application mobile,positive,4.64,Google Reviews
+R00807,Japan,GYM_06,2022-07,prix,positive,4.44,Survey
+R00808,France,GYM_01,2024-10,prix,neutral,3.57,Google Reviews
+R00809,Portugal,GYM_20,2025-06,affluence,positive,3.87,App Store
+R00810,Japan,GYM_08,2024-05,coachs,neutral,3.68,Instagram
+R00811,Italy,GYM_01,2023-11,horaires,positive,3.95,Survey
+R00812,USA,GYM_18,2024-12,machines,negative,1.83,Instagram
+R00813,Italy,GYM_19,2025-05,ambiance,neutral,2.9,Survey
+R00814,Portugal,GYM_12,2023-03,prix,neutral,2.76,Survey
+R00815,Portugal,GYM_12,2022-10,application mobile,positive,4.78,Google Reviews
+R00816,France,GYM_17,2022-09,horaires,negative,2.46,App Store
+R00817,USA,GYM_18,2024-08,machines,positive,4.7,App Store
+R00818,France,GYM_14,2025-03,cours collectifs,neutral,3.67,Google Reviews
+R00819,Morocco,GYM_07,2024-12,affluence,positive,4.15,Survey
+R00820,Japan,GYM_06,2025-06,affluence,neutral,2.98,Survey
+R00821,Japan,GYM_09,2025-05,cours collectifs,positive,3.85,TikTok
+R00822,Portugal,GYM_10,2024-11,application mobile,neutral,2.99,Survey
+R00823,Japan,GYM_03,2023-07,prix,positive,4.2,Survey
+R00824,USA,GYM_09,2024-08,cours collectifs,neutral,3.17,App Store
+R00825,France,GYM_05,2024-11,propreté,positive,4.7,Instagram
+R00826,Spain,GYM_10,2025-10,machines,positive,3.94,Google Reviews
+R00827,Japan,GYM_03,2024-08,cours collectifs,positive,4.25,App Store
+R00828,Germany,GYM_10,2024-08,horaires,neutral,3.08,Survey
+R00829,France,GYM_11,2022-10,propreté,positive,4.26,App Store
+R00830,Germany,GYM_03,2022-12,cours collectifs,neutral,2.9,App Store
+R00831,Germany,GYM_01,2025-10,cours collectifs,positive,4.27,Survey
+R00832,USA,GYM_08,2022-03,cours collectifs,neutral,3.38,Survey
+R00833,Spain,GYM_17,2023-02,machines,neutral,3.66,Survey
+R00834,Portugal,GYM_11,2025-11,propreté,positive,4.29,TikTok
+R00835,Spain,GYM_09,2023-08,cours collectifs,neutral,3.22,App Store
+R00836,France,GYM_07,2023-04,affluence,negative,2.16,App Store
+R00837,France,GYM_06,2025-02,prix,neutral,2.84,Survey
+R00838,Japan,GYM_01,2025-02,machines,negative,1.71,TikTok
+R00839,Italy,GYM_12,2023-04,coachs,neutral,2.81,Survey
+R00840,Spain,GYM_20,2025-05,propreté,positive,4.0,Google Reviews
+R00841,Morocco,GYM_05,2022-07,coachs,neutral,3.22,Survey
+R00842,Japan,GYM_11,2025-06,horaires,negative,2.26,Survey
+R00843,Japan,GYM_01,2023-11,coachs,neutral,3.63,App Store
+R00844,France,GYM_16,2024-12,application mobile,neutral,3.07,TikTok
+R00845,USA,GYM_07,2024-11,horaires,neutral,2.64,App Store
+R00846,USA,GYM_09,2025-03,vestiaires,negative,1.91,Instagram
+R00847,Spain,GYM_17,2023-07,application mobile,positive,4.03,TikTok
+R00848,Morocco,GYM_15,2025-05,vestiaires,positive,4.18,Survey
+R00849,Italy,GYM_01,2023-12,ambiance,neutral,3.08,Instagram
+R00850,Morocco,GYM_03,2024-11,affluence,neutral,2.79,Instagram
+R00851,USA,GYM_18,2023-07,horaires,positive,4.05,Survey
+R00852,Morocco,GYM_04,2025-07,prix,positive,4.99,Google Reviews
+R00853,Italy,GYM_06,2023-01,prix,negative,1.35,Survey
+R00854,Japan,GYM_04,2025-06,affluence,positive,4.94,Survey
+R00855,Portugal,GYM_02,2025-03,prix,positive,4.81,Google Reviews
+R00856,Japan,GYM_16,2022-06,machines,negative,1.51,Google Reviews
+R00857,Morocco,GYM_18,2024-03,horaires,neutral,3.21,Google Reviews
+R00858,Portugal,GYM_17,2022-05,application mobile,positive,4.56,Google Reviews
+R00859,Japan,GYM_17,2025-11,cours collectifs,positive,4.97,TikTok
+R00860,Germany,GYM_07,2025-07,cours collectifs,positive,4.39,TikTok
+R00861,Italy,GYM_18,2024-03,prix,neutral,3.35,TikTok
+R00862,Morocco,GYM_15,2024-04,prix,neutral,3.71,Instagram
+R00863,Italy,GYM_18,2023-10,coachs,positive,3.84,TikTok
+R00864,USA,GYM_12,2024-12,horaires,negative,1.35,App Store
+R00865,Germany,GYM_14,2023-09,ambiance,negative,1.08,Instagram
+R00866,Japan,GYM_13,2025-12,application mobile,neutral,3.09,App Store
+R00867,USA,GYM_15,2022-01,propreté,negative,2.45,App Store
+R00868,France,GYM_17,2023-08,propreté,positive,4.69,App Store
+R00869,Japan,GYM_07,2022-02,application mobile,negative,1.83,TikTok
+R00870,Italy,GYM_04,2023-11,coachs,positive,3.96,Instagram
+R00871,Portugal,GYM_12,2023-04,cours collectifs,negative,1.49,App Store
+R00872,Portugal,GYM_03,2025-01,cours collectifs,neutral,3.4,Google Reviews
+R00873,Morocco,GYM_16,2025-09,ambiance,positive,4.94,Google Reviews
+R00874,Portugal,GYM_02,2025-01,affluence,neutral,2.62,Google Reviews
+R00875,France,GYM_11,2024-04,affluence,positive,4.75,Google Reviews
+R00876,Japan,GYM_20,2025-05,affluence,negative,2.59,Google Reviews
+R00877,Portugal,GYM_17,2024-11,ambiance,positive,3.96,Instagram
+R00878,Morocco,GYM_17,2022-10,propreté,neutral,2.97,Survey
+R00879,USA,GYM_20,2022-06,cours collectifs,neutral,3.16,Survey
+R00880,Portugal,GYM_13,2023-10,prix,positive,4.44,Survey
+R00881,France,GYM_18,2022-06,affluence,positive,4.93,TikTok
+R00882,Germany,GYM_05,2024-07,vestiaires,neutral,3.43,Instagram
+R00883,USA,GYM_13,2023-01,vestiaires,neutral,3.11,TikTok
+R00884,Japan,GYM_08,2024-04,horaires,positive,3.84,TikTok
+R00885,Spain,GYM_04,2024-04,horaires,neutral,2.79,App Store
+R00886,Japan,GYM_11,2025-06,propreté,positive,4.79,App Store
+R00887,Italy,GYM_12,2024-05,ambiance,neutral,3.61,Instagram
+R00888,USA,GYM_02,2023-03,cours collectifs,negative,1.87,App Store
+R00889,Italy,GYM_03,2022-04,cours collectifs,positive,4.66,TikTok
+R00890,Italy,GYM_10,2025-09,prix,positive,3.81,App Store
+R00891,USA,GYM_16,2023-02,vestiaires,positive,4.78,Instagram
+R00892,Japan,GYM_18,2023-05,vestiaires,neutral,2.66,Survey
+R00893,Italy,GYM_01,2025-07,vestiaires,positive,4.11,Google Reviews
+R00894,Portugal,GYM_06,2023-01,ambiance,positive,4.43,App Store
+R00895,France,GYM_15,2022-01,prix,neutral,3.52,Survey
+R00896,Portugal,GYM_12,2022-02,application mobile,negative,1.32,Survey
+R00897,Japan,GYM_13,2025-10,prix,neutral,3.72,App Store
+R00898,USA,GYM_20,2022-12,cours collectifs,neutral,3.27,TikTok
+R00899,USA,GYM_18,2022-02,propreté,negative,2.35,Instagram
+R00900,Portugal,GYM_11,2025-12,coachs,neutral,2.9,Google Reviews
+R00901,Morocco,GYM_12,2023-08,cours collectifs,positive,4.89,TikTok
+R00902,Portugal,GYM_02,2024-01,propreté,neutral,2.67,TikTok
+R00903,Portugal,GYM_08,2024-02,coachs,positive,3.86,Google Reviews
+R00904,Germany,GYM_17,2025-04,cours collectifs,negative,1.55,Survey
+R00905,Japan,GYM_19,2023-08,ambiance,positive,4.94,App Store
+R00906,USA,GYM_18,2025-06,coachs,positive,4.51,TikTok
+R00907,Japan,GYM_05,2025-10,vestiaires,positive,4.34,Instagram
+R00908,Germany,GYM_05,2025-01,coachs,neutral,2.69,App Store
+R00909,Spain,GYM_18,2025-11,prix,neutral,3.17,Instagram
+R00910,Morocco,GYM_05,2023-09,affluence,neutral,2.91,Survey
+R00911,Portugal,GYM_15,2025-05,application mobile,neutral,3.35,Instagram
+R00912,Japan,GYM_04,2022-02,ambiance,positive,4.62,TikTok
+R00913,Portugal,GYM_20,2023-03,ambiance,neutral,3.55,Instagram
+R00914,Japan,GYM_01,2025-09,machines,positive,4.44,Instagram
+R00915,USA,GYM_12,2024-01,machines,positive,4.06,Survey
+R00916,Italy,GYM_06,2022-03,affluence,positive,4.08,Google Reviews
+R00917,Portugal,GYM_14,2025-07,cours collectifs,positive,3.87,Instagram
+R00918,Spain,GYM_06,2024-05,ambiance,negative,1.46,Survey
+R00919,Morocco,GYM_15,2024-04,affluence,negative,1.15,Google Reviews
+R00920,Germany,GYM_11,2025-12,ambiance,positive,4.6,TikTok
+R00921,France,GYM_17,2024-06,propreté,positive,4.78,Instagram
+R00922,Germany,GYM_02,2024-10,propreté,neutral,2.89,Instagram
+R00923,Portugal,GYM_15,2023-08,application mobile,positive,4.2,Survey
+R00924,Italy,GYM_14,2022-04,vestiaires,positive,4.21,Instagram
+R00925,USA,GYM_15,2024-09,prix,positive,4.7,Instagram
+R00926,Italy,GYM_13,2024-05,propreté,positive,4.02,Instagram
+R00927,USA,GYM_19,2023-01,machines,negative,2.2,Google Reviews
+R00928,Portugal,GYM_11,2025-10,coachs,neutral,3.65,Google Reviews
+R00929,Spain,GYM_04,2025-05,horaires,neutral,3.71,Google Reviews
+R00930,Germany,GYM_17,2022-11,affluence,neutral,2.76,TikTok
+R00931,Germany,GYM_02,2023-10,ambiance,neutral,3.46,Instagram
+R00932,Italy,GYM_05,2025-10,propreté,positive,4.52,Survey
+R00933,Portugal,GYM_10,2024-05,application mobile,neutral,3.6,Instagram
+R00934,Spain,GYM_05,2022-01,ambiance,negative,1.29,App Store
+R00935,France,GYM_15,2024-08,vestiaires,neutral,2.74,Google Reviews
+R00936,USA,GYM_08,2025-07,machines,positive,3.93,Survey
+R00937,Germany,GYM_15,2025-03,propreté,positive,4.7,Instagram
+R00938,Portugal,GYM_20,2023-02,propreté,neutral,2.61,Instagram
+R00939,Italy,GYM_02,2022-03,coachs,neutral,3.54,Google Reviews
+R00940,Portugal,GYM_11,2022-04,prix,negative,1.69,Survey
+R00941,Italy,GYM_06,2025-04,ambiance,neutral,3.62,TikTok
+R00942,Italy,GYM_15,2023-12,propreté,neutral,2.61,Google Reviews
+R00943,Portugal,GYM_11,2024-01,prix,positive,4.98,Survey
+R00944,Spain,GYM_10,2022-08,application mobile,positive,4.62,App Store
+R00945,Germany,GYM_17,2023-02,ambiance,positive,4.17,Google Reviews
+R00946,Spain,GYM_19,2025-05,vestiaires,neutral,2.68,Google Reviews
+R00947,USA,GYM_20,2025-10,application mobile,negative,2.49,Survey
+R00948,Morocco,GYM_09,2025-04,horaires,neutral,3.46,Instagram
+R00949,USA,GYM_17,2024-08,machines,neutral,3.47,Instagram
+R00950,Japan,GYM_10,2022-01,prix,negative,2.47,Google Reviews
+R00951,USA,GYM_04,2023-02,ambiance,neutral,3.1,Survey
+R00952,Germany,GYM_02,2024-12,cours collectifs,positive,4.16,Google Reviews
+R00953,Japan,GYM_10,2022-05,application mobile,positive,4.12,App Store
+R00954,Morocco,GYM_01,2023-10,horaires,positive,4.7,Survey
+R00955,France,GYM_06,2023-10,machines,positive,4.02,Survey
+R00956,France,GYM_05,2025-05,machines,neutral,3.53,TikTok
+R00957,Morocco,GYM_15,2024-03,propreté,neutral,3.64,TikTok
+R00958,Portugal,GYM_19,2023-09,vestiaires,neutral,3.63,TikTok
+R00959,France,GYM_07,2023-10,horaires,neutral,3.69,Google Reviews
+R00960,Italy,GYM_09,2023-10,affluence,negative,1.97,TikTok
+R00961,Italy,GYM_19,2022-12,ambiance,neutral,3.15,Google Reviews
+R00962,Portugal,GYM_11,2023-06,affluence,neutral,3.28,Google Reviews
+R00963,USA,GYM_08,2023-08,cours collectifs,positive,4.11,TikTok
+R00964,Portugal,GYM_06,2022-03,cours collectifs,positive,4.01,Google Reviews
+R00965,USA,GYM_17,2024-07,vestiaires,positive,4.33,Instagram
+R00966,Japan,GYM_11,2025-11,vestiaires,negative,1.21,App Store
+R00967,Morocco,GYM_05,2022-07,vestiaires,neutral,2.66,Instagram
+R00968,Japan,GYM_02,2025-10,vestiaires,positive,4.46,Google Reviews
+R00969,France,GYM_10,2025-08,ambiance,negative,2.06,Google Reviews
+R00970,Morocco,GYM_15,2022-07,vestiaires,negative,2.07,App Store
+R00971,France,GYM_19,2025-05,cours collectifs,neutral,2.65,App Store
+R00972,Japan,GYM_07,2024-11,horaires,positive,4.72,Survey
+R00973,Spain,GYM_09,2023-06,prix,positive,4.1,Google Reviews
+R00974,Spain,GYM_07,2024-12,horaires,neutral,3.2,App Store
+R00975,Italy,GYM_10,2022-11,prix,neutral,3.12,App Store
+R00976,Morocco,GYM_18,2022-09,propreté,positive,4.06,Survey
+R00977,France,GYM_04,2022-06,affluence,positive,4.39,Survey
+R00978,Italy,GYM_20,2025-05,machines,negative,1.74,TikTok
+R00979,Morocco,GYM_10,2023-01,vestiaires,positive,3.95,Google Reviews
+R00980,USA,GYM_19,2025-09,machines,positive,4.18,Google Reviews
+R00981,USA,GYM_10,2025-10,machines,neutral,3.68,Survey
+R00982,Japan,GYM_08,2025-04,application mobile,positive,4.26,App Store
+R00983,Germany,GYM_06,2025-07,horaires,neutral,3.21,App Store
+R00984,USA,GYM_16,2024-07,prix,positive,4.92,App Store
+R00985,USA,GYM_15,2023-07,horaires,negative,2.34,TikTok
+R00986,Italy,GYM_17,2025-10,prix,positive,4.52,App Store
+R00987,Spain,GYM_10,2024-02,ambiance,neutral,2.87,Survey
+R00988,Japan,GYM_20,2022-11,machines,positive,4.22,Survey
+R00989,Spain,GYM_11,2025-09,ambiance,positive,4.62,Survey
+R00990,Germany,GYM_19,2024-11,cours collectifs,neutral,2.91,Instagram
+R00991,Spain,GYM_19,2022-08,ambiance,negative,1.36,TikTok
+R00992,USA,GYM_11,2024-05,coachs,neutral,2.68,App Store
+R00993,Germany,GYM_03,2025-08,ambiance,neutral,3.63,Survey
+R00994,Morocco,GYM_16,2022-04,prix,neutral,3.74,Instagram
+R00995,Italy,GYM_19,2025-05,propreté,negative,1.57,Instagram
+R00996,Italy,GYM_15,2024-01,ambiance,neutral,3.78,TikTok
+R00997,USA,GYM_07,2023-09,application mobile,positive,4.78,TikTok
+R00998,Portugal,GYM_14,2023-11,prix,neutral,2.67,TikTok
+R00999,France,GYM_20,2024-02,coachs,negative,1.02,App Store
+R01000,France,GYM_12,2022-04,propreté,negative,2.65,TikTok
+R01001,Morocco,GYM_04,2022-02,cours collectifs,negative,2.48,Survey
+R01002,Germany,GYM_11,2024-02,affluence,neutral,3.2,Survey
+R01003,Japan,GYM_06,2023-01,vestiaires,positive,3.96,Survey
+R01004,Morocco,GYM_14,2025-07,coachs,positive,4.34,Instagram
+R01005,France,GYM_03,2022-10,machines,neutral,3.36,Survey
+R01006,Italy,GYM_03,2024-03,machines,positive,4.66,TikTok
+R01007,Germany,GYM_20,2024-09,affluence,positive,4.56,TikTok
+R01008,USA,GYM_13,2022-12,affluence,positive,4.62,TikTok
+R01009,France,GYM_19,2025-11,cours collectifs,neutral,2.83,TikTok
+R01010,Portugal,GYM_14,2025-01,horaires,negative,1.21,Google Reviews
+R01011,France,GYM_19,2023-12,prix,neutral,2.73,TikTok
+R01012,USA,GYM_03,2025-11,vestiaires,positive,5.0,App Store
+R01013,USA,GYM_17,2025-04,prix,positive,4.99,Instagram
+R01014,USA,GYM_03,2024-11,ambiance,neutral,3.61,App Store
+R01015,France,GYM_11,2022-01,machines,neutral,3.67,Survey
+R01016,USA,GYM_19,2024-03,horaires,neutral,3.43,App Store
+R01017,Portugal,GYM_06,2025-03,application mobile,positive,4.71,TikTok
+R01018,Portugal,GYM_02,2025-02,coachs,neutral,3.01,TikTok
+R01019,France,GYM_10,2025-04,propreté,negative,2.32,App Store
+R01020,USA,GYM_03,2022-05,application mobile,positive,3.88,App Store
+R01021,Italy,GYM_20,2023-05,propreté,positive,4.61,Google Reviews
+R01022,Italy,GYM_19,2025-07,machines,neutral,2.62,App Store
+R01023,Italy,GYM_09,2023-04,machines,neutral,3.74,Instagram
+R01024,France,GYM_11,2022-10,ambiance,negative,1.37,Instagram
+R01025,USA,GYM_14,2023-04,machines,neutral,2.66,Instagram
+R01026,Japan,GYM_19,2023-11,propreté,neutral,3.71,App Store
+R01027,Spain,GYM_02,2024-02,machines,positive,4.07,App Store
+R01028,USA,GYM_18,2025-08,affluence,positive,4.1,Survey
+R01029,Portugal,GYM_05,2024-04,propreté,neutral,3.6,App Store
+R01030,USA,GYM_13,2024-10,propreté,neutral,3.71,Google Reviews
+R01031,Morocco,GYM_14,2025-06,application mobile,neutral,3.78,App Store
+R01032,Portugal,GYM_09,2023-05,ambiance,negative,1.78,Survey
+R01033,USA,GYM_08,2025-02,cours collectifs,neutral,3.65,TikTok
+R01034,Morocco,GYM_06,2022-01,propreté,positive,4.94,Google Reviews
+R01035,France,GYM_14,2022-07,machines,positive,4.07,App Store
+R01036,Japan,GYM_10,2022-03,propreté,positive,4.03,TikTok
+R01037,Spain,GYM_02,2025-07,cours collectifs,negative,1.57,TikTok
+R01038,Spain,GYM_04,2025-03,coachs,positive,4.49,Survey
+R01039,Italy,GYM_04,2023-05,application mobile,neutral,3.11,Survey
+R01040,Spain,GYM_15,2023-06,affluence,negative,1.93,App Store
+R01041,Portugal,GYM_06,2023-06,propreté,neutral,2.88,Survey
+R01042,Germany,GYM_11,2023-05,application mobile,negative,1.39,Instagram
+R01043,USA,GYM_03,2023-01,ambiance,neutral,2.67,Survey
+R01044,Italy,GYM_16,2024-11,affluence,positive,3.92,Instagram
+R01045,Spain,GYM_15,2022-07,propreté,neutral,2.77,Google Reviews
+R01046,Spain,GYM_19,2024-05,propreté,neutral,2.82,Survey
+R01047,Italy,GYM_01,2025-07,affluence,negative,1.38,App Store
+R01048,Italy,GYM_11,2025-01,propreté,negative,1.47,TikTok
+R01049,USA,GYM_16,2025-11,prix,positive,4.07,TikTok
+R01050,Japan,GYM_01,2025-09,machines,positive,4.34,Google Reviews
+R01051,Morocco,GYM_11,2024-02,propreté,neutral,3.29,Google Reviews
+R01052,Morocco,GYM_18,2023-10,prix,negative,2.62,Survey
+R01053,Portugal,GYM_07,2022-03,affluence,positive,4.09,Instagram
+R01054,Portugal,GYM_13,2025-05,horaires,negative,1.01,Survey
+R01055,Spain,GYM_15,2022-09,propreté,neutral,3.02,Instagram
+R01056,France,GYM_19,2024-01,prix,positive,4.75,TikTok
+R01057,Portugal,GYM_16,2024-05,propreté,neutral,2.71,Google Reviews
+R01058,Morocco,GYM_02,2025-11,propreté,positive,4.92,Survey
+R01059,Spain,GYM_07,2025-07,vestiaires,negative,1.99,Survey
+R01060,Italy,GYM_19,2022-05,propreté,positive,4.9,Instagram
+R01061,USA,GYM_01,2025-04,propreté,positive,4.77,Instagram
+R01062,Italy,GYM_01,2022-04,application mobile,positive,4.61,Google Reviews
+R01063,USA,GYM_20,2025-02,prix,positive,4.72,Google Reviews
+R01064,Spain,GYM_16,2025-04,cours collectifs,neutral,2.67,Google Reviews
+R01065,Japan,GYM_14,2025-12,affluence,positive,4.43,App Store
+R01066,Spain,GYM_19,2023-09,cours collectifs,neutral,2.91,Google Reviews
+R01067,Italy,GYM_11,2023-06,coachs,positive,4.28,Survey
+R01068,Italy,GYM_12,2024-05,cours collectifs,neutral,3.69,TikTok
+R01069,France,GYM_05,2025-05,ambiance,positive,3.87,Survey
+R01070,Italy,GYM_01,2022-06,propreté,negative,2.34,Google Reviews
+R01071,Italy,GYM_03,2025-02,application mobile,neutral,2.97,Survey
+R01072,USA,GYM_05,2025-05,application mobile,positive,3.88,TikTok
+R01073,USA,GYM_14,2022-12,ambiance,positive,4.23,Google Reviews
+R01074,Italy,GYM_16,2022-06,application mobile,neutral,3.3,App Store
+R01075,Germany,GYM_01,2023-01,prix,neutral,3.36,TikTok
+R01076,Spain,GYM_20,2024-11,vestiaires,positive,4.21,Instagram
+R01077,USA,GYM_07,2023-01,prix,positive,4.78,Instagram
+R01078,USA,GYM_16,2025-07,propreté,positive,4.89,Google Reviews
+R01079,Morocco,GYM_10,2023-05,horaires,positive,3.83,TikTok
+R01080,USA,GYM_02,2022-04,vestiaires,positive,4.34,Instagram
+R01081,Italy,GYM_01,2022-08,prix,neutral,3.66,Instagram
+R01082,USA,GYM_19,2024-03,cours collectifs,neutral,3.46,App Store
+R01083,Japan,GYM_04,2022-07,cours collectifs,positive,4.21,Survey
+R01084,Japan,GYM_13,2022-05,machines,negative,1.74,TikTok
+R01085,USA,GYM_02,2022-10,cours collectifs,negative,2.28,TikTok
+R01086,USA,GYM_06,2022-09,machines,positive,4.7,Instagram
+R01087,Morocco,GYM_09,2022-09,propreté,positive,4.12,TikTok
+R01088,France,GYM_09,2024-06,machines,positive,4.01,Survey
+R01089,Italy,GYM_11,2023-07,ambiance,positive,3.88,Instagram
+R01090,Italy,GYM_19,2023-03,prix,negative,1.92,Survey
+R01091,USA,GYM_07,2024-06,application mobile,neutral,3.44,Google Reviews
+R01092,Germany,GYM_08,2024-04,ambiance,positive,4.89,Instagram
+R01093,Italy,GYM_19,2024-03,propreté,negative,1.49,Google Reviews
+R01094,USA,GYM_17,2024-10,affluence,positive,4.84,Survey
+R01095,Spain,GYM_15,2022-06,vestiaires,neutral,3.46,Google Reviews
+R01096,Germany,GYM_07,2023-07,cours collectifs,positive,3.9,Google Reviews
+R01097,France,GYM_16,2022-11,machines,neutral,3.16,TikTok
+R01098,France,GYM_15,2022-09,affluence,positive,4.92,Instagram
+R01099,Morocco,GYM_15,2022-01,prix,neutral,2.78,Survey
+R01100,Morocco,GYM_17,2024-04,application mobile,positive,4.35,TikTok
+R01101,Japan,GYM_03,2023-10,propreté,neutral,3.16,TikTok
+R01102,Morocco,GYM_02,2023-12,machines,positive,4.92,TikTok
+R01103,France,GYM_12,2025-06,vestiaires,positive,4.26,Google Reviews
+R01104,Japan,GYM_05,2023-04,vestiaires,negative,2.22,Google Reviews
+R01105,USA,GYM_19,2025-09,cours collectifs,negative,2.64,Instagram
+R01106,Morocco,GYM_12,2024-09,affluence,negative,1.82,App Store
+R01107,France,GYM_03,2024-05,machines,positive,4.97,TikTok
+R01108,Spain,GYM_16,2025-08,vestiaires,neutral,3.21,App Store
+R01109,USA,GYM_20,2025-08,prix,positive,4.29,Instagram
+R01110,USA,GYM_03,2022-12,application mobile,positive,5.0,Google Reviews
+R01111,Spain,GYM_06,2025-09,coachs,positive,4.56,Survey
+R01112,Italy,GYM_07,2025-05,propreté,neutral,3.04,App Store
+R01113,Germany,GYM_18,2024-07,horaires,negative,1.46,Survey
+R01114,USA,GYM_01,2022-05,propreté,positive,5.0,Instagram
+R01115,Morocco,GYM_14,2025-06,horaires,neutral,3.38,Survey
+R01116,USA,GYM_15,2022-09,application mobile,positive,3.84,Instagram
+R01117,Portugal,GYM_08,2023-07,propreté,neutral,3.35,Instagram
+R01118,Morocco,GYM_10,2022-11,ambiance,positive,3.94,Instagram
+R01119,Portugal,GYM_06,2025-10,coachs,negative,1.14,Instagram
+R01120,Japan,GYM_04,2023-09,ambiance,positive,4.61,Instagram
+R01121,USA,GYM_09,2023-02,vestiaires,positive,4.06,Google Reviews
+R01122,Morocco,GYM_12,2024-05,vestiaires,positive,4.45,Instagram
+R01123,Portugal,GYM_04,2024-02,machines,negative,1.96,Instagram
+R01124,USA,GYM_11,2025-12,vestiaires,positive,4.25,TikTok
+R01125,Morocco,GYM_10,2023-07,ambiance,positive,4.28,Instagram
+R01126,USA,GYM_11,2025-11,machines,neutral,2.91,Google Reviews
+R01127,Italy,GYM_18,2022-02,affluence,positive,3.82,TikTok
+R01128,Japan,GYM_15,2023-09,propreté,positive,4.21,TikTok
+R01129,Japan,GYM_19,2023-06,cours collectifs,neutral,3.58,Google Reviews
+R01130,Spain,GYM_18,2025-08,prix,negative,1.36,TikTok
+R01131,Germany,GYM_07,2025-03,ambiance,neutral,3.58,TikTok
+R01132,France,GYM_12,2025-10,affluence,positive,4.83,App Store
+R01133,Germany,GYM_12,2023-11,horaires,positive,3.9,App Store
+R01134,USA,GYM_18,2025-11,machines,positive,4.5,Survey
+R01135,USA,GYM_10,2025-11,affluence,positive,3.94,Survey
+R01136,Italy,GYM_19,2022-10,cours collectifs,neutral,3.48,App Store
+R01137,USA,GYM_17,2022-05,ambiance,negative,2.39,Survey
+R01138,Spain,GYM_01,2023-06,affluence,positive,4.11,Instagram
+R01139,USA,GYM_19,2022-09,cours collectifs,neutral,3.7,Instagram
+R01140,Germany,GYM_10,2022-03,application mobile,neutral,3.14,TikTok
+R01141,Portugal,GYM_16,2024-06,cours collectifs,neutral,3.34,Google Reviews
+R01142,France,GYM_05,2025-05,machines,positive,4.88,Google Reviews
+R01143,Portugal,GYM_14,2025-09,cours collectifs,positive,4.13,Google Reviews
+R01144,Spain,GYM_09,2022-05,ambiance,neutral,3.06,App Store
+R01145,USA,GYM_19,2023-05,machines,positive,3.85,Google Reviews
+R01146,Morocco,GYM_17,2022-02,application mobile,neutral,3.14,Instagram
+R01147,France,GYM_05,2025-09,coachs,positive,4.5,App Store
+R01148,Italy,GYM_02,2024-03,horaires,positive,4.37,Google Reviews
+R01149,Portugal,GYM_10,2022-05,vestiaires,neutral,3.3,Instagram
+R01150,Italy,GYM_04,2022-11,vestiaires,neutral,3.57,App Store
+R01151,Morocco,GYM_10,2025-09,horaires,positive,3.87,Google Reviews
+R01152,Morocco,GYM_05,2024-10,application mobile,positive,4.92,App Store
+R01153,USA,GYM_14,2022-11,prix,positive,4.89,Instagram
+R01154,Italy,GYM_17,2023-01,vestiaires,positive,4.47,TikTok
+R01155,Spain,GYM_14,2022-05,prix,positive,3.93,Instagram
+R01156,France,GYM_16,2025-09,horaires,positive,4.34,Instagram
+R01157,USA,GYM_20,2023-10,coachs,neutral,2.95,App Store
+R01158,France,GYM_04,2025-09,coachs,positive,4.16,Instagram
+R01159,Portugal,GYM_05,2022-06,affluence,positive,4.13,Google Reviews
+R01160,Spain,GYM_01,2024-04,propreté,neutral,3.48,Instagram
+R01161,Spain,GYM_02,2024-09,ambiance,neutral,2.89,Google Reviews
+R01162,USA,GYM_04,2022-03,prix,negative,2.61,App Store
+R01163,France,GYM_04,2025-03,cours collectifs,neutral,3.3,TikTok
+R01164,Japan,GYM_06,2022-02,prix,neutral,3.42,Instagram
+R01165,Portugal,GYM_19,2022-11,vestiaires,positive,4.79,TikTok
+R01166,Japan,GYM_17,2022-07,ambiance,neutral,2.92,Google Reviews
+R01167,Japan,GYM_07,2022-11,vestiaires,negative,1.21,Google Reviews
+R01168,Spain,GYM_07,2025-10,machines,negative,1.55,App Store
+R01169,Italy,GYM_15,2022-07,coachs,neutral,2.75,App Store
+R01170,Germany,GYM_14,2023-03,affluence,positive,4.39,Google Reviews
+R01171,Morocco,GYM_04,2024-10,coachs,positive,4.67,Survey
+R01172,Morocco,GYM_10,2022-03,prix,neutral,3.06,App Store
+R01173,USA,GYM_04,2024-06,ambiance,positive,4.84,App Store
+R01174,USA,GYM_08,2023-07,affluence,neutral,3.31,Instagram
+R01175,Spain,GYM_16,2023-12,coachs,negative,1.33,Google Reviews
+R01176,USA,GYM_04,2024-10,prix,positive,4.18,Google Reviews
+R01177,Italy,GYM_13,2025-02,prix,positive,4.64,Instagram
+R01178,Spain,GYM_12,2023-10,cours collectifs,negative,2.67,TikTok
+R01179,Germany,GYM_04,2024-04,machines,positive,4.69,App Store
+R01180,Portugal,GYM_13,2025-07,ambiance,positive,3.91,Survey
+R01181,USA,GYM_17,2024-06,prix,positive,4.99,Google Reviews
+R01182,Portugal,GYM_16,2025-05,coachs,neutral,3.47,Google Reviews
+R01183,Spain,GYM_02,2024-08,propreté,negative,2.27,Instagram
+R01184,Germany,GYM_20,2022-10,application mobile,neutral,3.4,TikTok
+R01185,Spain,GYM_03,2024-10,machines,neutral,2.62,Survey
+R01186,Japan,GYM_10,2024-08,vestiaires,neutral,2.67,App Store
+R01187,Morocco,GYM_18,2022-03,affluence,neutral,3.28,Google Reviews
+R01188,Germany,GYM_15,2024-01,machines,positive,4.16,Survey
+R01189,France,GYM_02,2025-07,application mobile,positive,4.24,Instagram
+R01190,USA,GYM_14,2025-10,affluence,positive,3.81,Survey
+R01191,Spain,GYM_19,2025-07,vestiaires,neutral,3.47,TikTok
+R01192,USA,GYM_16,2022-11,vestiaires,neutral,2.73,Google Reviews
+R01193,Germany,GYM_09,2024-01,ambiance,neutral,2.62,App Store
+R01194,Portugal,GYM_11,2025-02,propreté,positive,3.91,Instagram
+R01195,Morocco,GYM_12,2025-02,propreté,negative,2.7,App Store
+R01196,Germany,GYM_04,2023-11,affluence,positive,3.8,App Store
+R01197,France,GYM_08,2025-06,application mobile,positive,4.9,TikTok
+R01198,Spain,GYM_03,2022-08,horaires,negative,2.52,Instagram
+R01199,France,GYM_18,2024-06,affluence,positive,4.43,TikTok
+R01200,Germany,GYM_09,2024-07,ambiance,positive,4.91,Google Reviews
